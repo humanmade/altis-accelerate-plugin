@@ -187,7 +187,7 @@ function get_analytics_data() : ? string {
 	if ( is_wp_error( $next_processed ) ) {
 		// Log the error.
 		// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
-		log( 'Error: Could not fetch max date for next analytics data export batch. Got: ' . $next_processed->get_error_message(), E_USER_ERROR );
+		log( 'Error: Could not fetch max date for next analytics data export batch. Got: ' . $next_processed->get_error_message(), E_USER_WARNING );
 		return null;
 	}
 
@@ -209,7 +209,7 @@ function get_analytics_data() : ? string {
 	if ( is_wp_error( $result ) ) {
 		// Log the error.
 		// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
-		log( 'Error: Could not fetch list of analytics data files. Got: ' . $result->get_error_message(), E_USER_ERROR );
+		log( 'Error: Could not fetch list of analytics data files. Got: ' . $result->get_error_message(), E_USER_WARNING );
 		return null;
 	}
 
