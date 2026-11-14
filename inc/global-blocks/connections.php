@@ -16,7 +16,7 @@ const RELATIONSHIP_TAXONOMY = 'wp_block_to_post';
 const BLOCK_USAGE_COUNT_CACHE_KEY_FORMAT = 'block_usage_count_%d';
 
 /**
- * Altis\GlobalBlocks\Connections Bootstrap.
+ * Altis\Accelerate\GlobalBlocks\Connections Bootstrap.
  */
 function bootstrap() {
 	add_action( 'init',                                __NAMESPACE__ . '\\register_relationship_taxonomy' );
@@ -72,11 +72,11 @@ function maybe_create_shadow_term( int $post_id, WP_Post $post ) : bool {
 		return false;
 	}
 
-	$term = get_associated_term( $post_id, RELATIONSHIP_TAXONOMY );
+	$term = get_associated_term( $post_id );
 
 	// If no term exists, create the term.
 	if ( ! $term ) {
-		return create_shadow_taxonomy_term( $post_id, $post, RELATIONSHIP_TAXONOMY );
+		return create_shadow_taxonomy_term( $post_id, $post );
 	}
 
 	// Verify that the shadow term name and slug are in sync with the post title and slug.
@@ -140,7 +140,7 @@ function delete_shadow_term( int $post_id ) : bool {
 		return false;
 	}
 
-	$term = get_associated_term( $post_id, RELATIONSHIP_TAXONOMY );
+	$term = get_associated_term( $post_id );
 
 	if ( ! $term ) {
 		return false;
@@ -193,7 +193,7 @@ function get_associated_term( int $post_id ) {
 /**
  * Gets the associated shadow term ID of a given post object
  *
- * @param int $post Post ID to get shadow term for.
+ * @param int $post_id Post ID to get shadow term for.
  *
  * @return int The term_id or 0 if no associated term was found.
  */
@@ -251,7 +251,7 @@ function synchronize_associated_terms( int $post_id, WP_Post $post_after, WP_Pos
 	);
 
 	if ( empty( $reusable_blocks ) ) {
-		$terms_set = wp_set_object_terms( $post_id, null, RELATIONSHIP_TAXONOMY );
+		$terms_set = wp_set_object_terms( $post_id, [], RELATIONSHIP_TAXONOMY );
 
 		return ! is_wp_error( $terms_set );
 	}

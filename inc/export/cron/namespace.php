@@ -37,7 +37,7 @@ function bootstrap() : void {
 	/**
 	 * Filter to allow disabling the functionality altogether.
 	 *
-	 * @param bool Whether to enable the data export cron job.
+	 * @param bool $enabled Whether to enable the data export cron job.
 	 */
 	if ( ! apply_filters( 'altis.accelerate.export.cron.enabled', true ) ) {
 		return;
@@ -63,7 +63,7 @@ function setup_cron_schedule() : void {
 	/**
 	 * Filter the cron job schedule interval.
 	 *
-	 * @param string Cron schedule name.
+	 * @param string $frequency Cron schedule name.
 	 */
 	$frequency = apply_filters( 'altis.accelerate.export.cron.frequency', ALTIS_ACCELERATE_EXPORT_CRON_FREQUENCY );
 
@@ -153,7 +153,7 @@ function cron_handler() : void {
 /**
  * Get analytics data from ClickHouse.
  *
- * @return string NDJSON string of analytics data.
+ * @return string|null NDJSON string of analytics data, or null on failure.
  */
 function get_analytics_data() : ? string {
 	// Check the last processed file key.
@@ -162,7 +162,7 @@ function get_analytics_data() : ? string {
 	/**
 	 * Limit the query to X number of rows, in case the last timestamp isn't found.
 	 *
-	 * @param int Number of files to limit the query to.
+	 * @param int $max_rows Number of rows to limit the query to.
 	 */
 	$max_rows = apply_filters( 'altis.accelerate.export.cron.max_rows', 15000 );
 
@@ -187,7 +187,7 @@ function get_analytics_data() : ? string {
 	if ( is_wp_error( $next_processed ) ) {
 		// Log the error.
 		// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
-		log( 'Error: Could not fetch max date for next analytics data export batch. Got: ' . $next_processed->get_error_message(), E_USER_ERROR );
+		log( 'Error: Could not fetch max date for next analytics data export batch. Got: ' . $next_processed->get_error_message(), E_USER_WARNING );
 		return null;
 	}
 
@@ -209,7 +209,7 @@ function get_analytics_data() : ? string {
 	if ( is_wp_error( $result ) ) {
 		// Log the error.
 		// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
-		log( 'Error: Could not fetch list of analytics data files. Got: ' . $result->get_error_message(), E_USER_ERROR );
+		log( 'Error: Could not fetch list of analytics data files. Got: ' . $result->get_error_message(), E_USER_WARNING );
 		return null;
 	}
 
