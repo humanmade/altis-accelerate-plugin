@@ -10,6 +10,8 @@ namespace Altis\Accelerate\Blocks\REST_API;
 use Altis\Accelerate\Blocks;
 use Altis\Accelerate\Utils;
 use WP_Error;
+use WP_Post;
+use WP_REST_Request;
 use WP_REST_Posts_Controller;
 use WP_REST_Server;
 
@@ -182,7 +184,7 @@ class Posts_Controller extends WP_REST_Posts_Controller {
 			}
 		}
 
-		return array_values( $variants );
+		return $variants;
 	}
 
 	/**

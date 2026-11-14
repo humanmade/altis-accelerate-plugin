@@ -135,7 +135,7 @@ function get_variants_data_schema() : array {
 /**
  * Validate Experience Block ID.
  *
- * @param int $param The Experience Block ID.
+ * @param mixed $param The Experience Block ID.
  * @return bool
  */
 function validate_id( $param ) : bool {
@@ -146,10 +146,10 @@ function validate_id( $param ) : bool {
  * Sanitize Experience Block ID.
  *
  * @param int $param The Experience Block ID.
- * @return int
+ * @return string
  */
 function sanitize_id( $param ) : string {
-	return absint( $param );
+	return (string) absint( $param );
 }
 
 /**

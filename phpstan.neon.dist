@@ -1,0 +1,90 @@
+includes:
+    - vendor/szepeviktor/phpstan-wordpress/extension.neon
+
+parameters:
+    level: 5
+    treatPhpDocTypesAsCertain: false
+    phpVersion:
+        min: 80200
+        max: 80499
+    paths:
+        - plugin.php
+        - inc
+    scanDirectories:
+        - lib
+    scanFiles:
+        - plugins/asset-loader/inc/namespace.php
+        - vendor/php-stubs/acf-pro-stubs/acf-pro-stubs.php
+        - tests/phpstan/wp-cli.stub
+    bootstrapFiles:
+        - tests/phpstan/bootstrap.php
+    stubFiles:
+        - vendor/php-stubs/wordpress-stubs/wordpress-stubs.php
+        - tests/phpstan/foundry.stub
+    ignoreErrors:
+        # Altis provides this dependency under its root vendor directory, which is absent in the standalone plugin checkout.
+        -
+            identifier: requireOnce.fileNotFound
+            message: '#^Path in require_once\(\) "/vendor/humanmade/asset-loader/asset-loader\.php" is not a file or it does not exist\.$#'
+            path: inc/namespace.php
+            count: 1
+        # Known bug: `! $screen->id === '...'` compares a bool to a string, so the condition is always false and the activation message never renders here.
+        -
+            identifier: booleanAnd.alwaysFalse
+            message: '#^Result of && is always false\.$#'
+            path: inc/admin/namespace.php
+            count: 1
+        # Same precedence bug in `! $screen->id === '...'`: the strict comparison of a bool with a string can never be true.
+        -
+            identifier: identical.alwaysFalse
+            message: '#^Strict comparison using === between bool and ''accelerate_page…'' will always evaluate to false\.$#'
+            path: inc/admin/namespace.php
+            count: 1
+        # get_home_url() receives the path as its blog ID argument; correcting the argument position could change filtered home URLs.
+        -
+            identifier: argument.type
+            message: '#^Parameter \#1 \$blog_id of function get_home_url expects int\|null, string given\.$#'
+            path: inc/api/namespace.php
+            count: 1
+        # Known bug: the `%/block.json` placeholder is invalid, so sprintf() throws a ValueError instead of the warning being logged.
+        -
+            identifier: argument.sprintf
+            message: '#^Call to sprintf contains an invalid placeholder\.$#'
+            path: inc/blocks/namespace.php
+            count: 2
+        # get_variants() passes a WP_Post to the array-only get_subtype(); correcting the method contract changes the failing request path.
+        -
+            identifier: argument.type
+            message: '#^Parameter \#1 \$post of method Altis\\Accelerate\\Blocks\\REST_API\\Posts_Controller::get_subtype\(\) expects array, WP_Post\|null given\.$#'
+            path: inc/blocks/rest_api/class-posts-controller.php
+            count: 1
+        # The connection callbacks return bool for direct callers; WordPress actions discard the value.
+        -
+            identifier: return.void
+            message: '#^Action callback returns bool but should not return anything\.$#'
+            path: inc/global-blocks/connections.php
+            count: 3
+        # Cast/coalesce precedence bug: `(int) $postarr['ID'] ?? 0` casts before coalescing, so correcting it would suppress an existing undefined-ID warning.
+        -
+            identifier: nullCoalesce.expr
+            message: '#^Expression on left side of \?\? is not nullable\.$#'
+            path: inc/global-blocks/namespace.php
+            count: 1
+        # This guard runs while WordPress may still be installing and deliberately reads the bootstrap constant directly.
+        -
+            identifier: phpstanWP.wpConstant.fetch
+            message: '#^Found usage of constant WP_INSTALLING\. Use wp_installing\(\) instead\.$#'
+            path: inc/namespace.php
+            count: 1
+        # Experiment scheduling deliberately reads the bootstrap constant directly.
+        -
+            identifier: phpstanWP.wpConstant.fetch
+            message: '#^Found usage of constant WP_INSTALLING\. Use wp_installing\(\) instead\.$#'
+            path: inc/experiments/namespace.php
+            count: 1
+        # Export bootstrap deliberately reads the bootstrap constant directly.
+        -
+            identifier: phpstanWP.wpConstant.fetch
+            message: '#^Found usage of constant WP_INSTALLING\. Use wp_installing\(\) instead\.$#'
+            path: inc/export/cron/namespace.php
+            count: 1
