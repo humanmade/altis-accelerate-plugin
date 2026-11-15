@@ -22,11 +22,19 @@
 	<!-- Prevent deprecation warnings in WPCS breaking checks. -->
 	<config name="ignore_warnings_on_exit" value="1"/>
 
+	<!-- Minimum supported WordPress version, matching "Requires at least" in readme.txt. -->
+	<config name="minimum_wp_version" value="6.4"/>
+
 	<!-- Check for PHP cross-version compatibility. -->
-	<config name="testVersion" value="7.1-"/>
+	<config name="testVersion" value="8.2-"/>
 	<rule ref="PHPCompatibility"/>
 
 	<!-- Check against recommended ruleset for usage on the VIP Go platform. -->
 	<rule ref="WordPress-VIP-Go"/>
+
+	<!-- Tests interpolate the plugin's own table names into cleanup queries. -->
+	<rule ref="WordPress.DB.PreparedSQL.InterpolatedNotPrepared">
+		<exclude-pattern>tests/*</exclude-pattern>
+	</rule>
 
 </ruleset>
