@@ -1,0 +1,70 @@
+<?php
+
+namespace Foundry\Database;
+
+/**
+ * @phpstan-import-type QueryArgs from Query
+ */
+abstract class Model {
+	/**
+	 * @param array<string, mixed> $where
+	 * @param QueryArgs            $args
+	 * @return Query<static>
+	 */
+	public static function query( array $where, array $args = [] ) : Query {
+	}
+}
+
+/**
+ * @template TModel of Model
+ * @phpstan-type QueryArgs array{ page?: int, per_page?: int, order_by?: array<string, 'ASC'|'DESC'>, no_found_rows?: bool }
+ */
+class Query {
+	/** @var array{ model: class-string<TModel>, table: string, schema: array{ fields: array<string, string>, indexes?: array<string> } } */
+	protected $config;
+
+	/** @var array{ page?: int, per_page?: int, order_by?: array<string, 'ASC'|'DESC'>, no_found_rows?: bool } */
+	protected $args;
+
+	/** @var array<string|int, mixed> */
+	protected $where;
+
+	/**
+	 * @param array<string|int, mixed> $args
+	 * @return array{ 0: string, 1: list<mixed> }|\WP_Error
+	 */
+	protected function build_where( array $args ) {
+	}
+
+	/**
+	 * @return QueryResults<TModel>|\WP_Error
+	 */
+	public function get_results() {
+	}
+}
+
+/**
+ * @template TModel of Model
+ * @implements \ArrayAccess<int, TModel>
+ * @implements \Iterator<int, TModel>
+ */
+class QueryResults implements \ArrayAccess, \Countable, \Iterator {
+	/**
+	 * @param array{ model: class-string<TModel>, table: string, schema: array{ fields: array<string, string>, indexes?: array<string> } } $config
+	 * @param array<int, object> $results
+	 */
+	public function __construct( array $config, array $results, int $total_available ) {
+	}
+
+	/** @return TModel */
+	public function current() : Model {
+	}
+
+	/** @return TModel|null */
+	public function offsetGet( mixed $offset ) : ?Model {
+	}
+
+	/** @return array<int, TModel> */
+	public function as_array() {
+	}
+}

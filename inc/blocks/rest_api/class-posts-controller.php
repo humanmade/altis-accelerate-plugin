@@ -10,6 +10,8 @@ namespace Altis\Accelerate\Blocks\REST_API;
 use Altis\Accelerate\Blocks;
 use Altis\Accelerate\Utils;
 use WP_Error;
+use WP_Post;
+use WP_REST_Request;
 use WP_REST_Posts_Controller;
 use WP_REST_Server;
 
@@ -148,10 +150,10 @@ class Posts_Controller extends WP_REST_Posts_Controller {
 	 * @return array
 	 */
 	public function get_variants( array $post ) : array {
+		$subtype = $this->get_subtype( $post );
 		$post = get_post( $post['id'] );
 		$variants = [];
 		$blocks = parse_blocks( $post->post_content );
-		$subtype = $this->get_subtype( $post );
 
 		foreach ( $blocks as $id => $variant ) {
 			if ( $variant['blockName'] !== 'altis/variant' ) {
@@ -182,7 +184,7 @@ class Posts_Controller extends WP_REST_Posts_Controller {
 			}
 		}
 
-		return array_values( $variants );
+		return $variants;
 	}
 
 	/**
