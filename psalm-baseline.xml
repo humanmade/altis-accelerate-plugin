@@ -1,0 +1,1530 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<files psalm-version="6.20.11@fca8e037ed356b9fc1afc213902e82dfad418eba">
+  <file src="inc/abilities/attribution.php">
+    <RedundantConditionGivenDocblockType>
+      <code><![CDATA[! is_wp_error( $first_touch_result ) && is_array( $first_touch_result )]]></code>
+      <code><![CDATA[! is_wp_error( $last_touch_result ) && is_array( $last_touch_result )]]></code>
+      <code><![CDATA[is_array( $first_touch_result )]]></code>
+      <code><![CDATA[is_array( $last_touch_result )]]></code>
+      <code><![CDATA[is_array( $result )]]></code>
+      <code><![CDATA[is_array( $result )]]></code>
+      <code><![CDATA[is_array( $result )]]></code>
+    </RedundantConditionGivenDocblockType>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[$campaign_filter]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/abilities/author.php">
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[! $author_id]]></code>
+      <code><![CDATA[$author_id]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/abilities/content.php">
+    <PossiblyNullIterator>
+      <code><![CDATA[$query->posts]]></code>
+    </PossiblyNullIterator>
+    <RedundantCastGivenDocblockType>
+      <code><![CDATA[(int) $query->found_posts]]></code>
+    </RedundantCastGivenDocblockType>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[empty( $url )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/abilities/discovery.php">
+    <DocblockTypeContradiction>
+      <code><![CDATA[null]]></code>
+    </DocblockTypeContradiction>
+    <InvalidArgument>
+      <code><![CDATA[[
+					'per_page' => 1,
+					'order_by' => [ 'updated_at' => 'DESC' ],
+				]]]></code>
+    </InvalidArgument>
+    <MissingClosureParamType>
+      <code><![CDATA[$item]]></code>
+    </MissingClosureParamType>
+    <PossiblyFalseArgument>
+      <code><![CDATA[$comparison_end]]></code>
+      <code><![CDATA[$comparison_start]]></code>
+      <code><![CDATA[$current_end]]></code>
+      <code><![CDATA[$current_end]]></code>
+      <code><![CDATA[$current_start]]></code>
+      <code><![CDATA[wp_json_encode( [
+				$exp_results,
+				$experiment->get_variants_snapshot(),
+			] )]]></code>
+    </PossiblyFalseArgument>
+    <PossiblyFalseOperand>
+      <code><![CDATA[$comparison_end]]></code>
+      <code><![CDATA[$current_end]]></code>
+      <code><![CDATA[$current_start]]></code>
+      <code><![CDATA[strtotime( $input['date_range']['end'] )]]></code>
+    </PossiblyFalseOperand>
+    <PossiblyInvalidIterator>
+      <code><![CDATA[$terms]]></code>
+      <code><![CDATA[$terms]]></code>
+    </PossiblyInvalidIterator>
+    <PossiblyNullArgument>
+      <code><![CDATA[$prev_views]]></code>
+      <code><![CDATA[$views]]></code>
+    </PossiblyNullArgument>
+    <PossiblyNullArrayAccess>
+      <code><![CDATA[$current_metrics['lift']]]></code>
+      <code><![CDATA[$current_metrics['lift']['conversions']]]></code>
+      <code><![CDATA[$current_metrics['views']]]></code>
+      <code><![CDATA[$current_metrics['visitors']]]></code>
+      <code><![CDATA[$field['options']]]></code>
+      <code><![CDATA[$field['options']]]></code>
+      <code><![CDATA[$field['options']['array']]]></code>
+      <code><![CDATA[$field['options']['column']]]></code>
+      <code><![CDATA[$previous_metrics['views']]]></code>
+    </PossiblyNullArrayAccess>
+    <PossiblyNullIterator>
+      <code><![CDATA[$query->posts]]></code>
+    </PossiblyNullIterator>
+    <PossiblyNullOperand>
+      <code><![CDATA[$conversions]]></code>
+      <code><![CDATA[$conversions]]></code>
+    </PossiblyNullOperand>
+    <PossiblyUndefinedArrayOffset>
+      <code><![CDATA[$exp_results['winner']]]></code>
+    </PossiblyUndefinedArrayOffset>
+    <RedundantConditionGivenDocblockType>
+      <code><![CDATA[! empty( $completed )]]></code>
+      <code><![CDATA[! empty( $completed )]]></code>
+    </RedundantConditionGivenDocblockType>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[! $column]]></code>
+      <code><![CDATA[! $post_id]]></code>
+      <code><![CDATA[$annotation_key]]></code>
+      <code><![CDATA[$annotation_key]]></code>
+      <code><![CDATA[$date_end_ms]]></code>
+      <code><![CDATA[$date_end_ms]]></code>
+      <code><![CDATA[$end_time]]></code>
+      <code><![CDATA[$entity_id]]></code>
+      <code><![CDATA[$include_estimates]]></code>
+      <code><![CDATA[$preset]]></code>
+      <code><![CDATA[$preset]]></code>
+      <code><![CDATA[$previous_metrics]]></code>
+      <code><![CDATA[$start_time]]></code>
+      <code><![CDATA[$subject_post_id]]></code>
+      <code><![CDATA[empty( $config['audience'] )]]></code>
+      <code><![CDATA[empty( $post_ids )]]></code>
+      <code><![CDATA[empty( $rows )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/abilities/engagement.php">
+    <RedundantConditionGivenDocblockType>
+      <code><![CDATA[is_array( $exit_result )]]></code>
+      <code><![CDATA[is_array( $recirc_result )]]></code>
+      <code><![CDATA[is_array( $scroll_result )]]></code>
+      <code><![CDATA[is_array( $session_result )]]></code>
+      <code><![CDATA[is_array( $time_result )]]></code>
+    </RedundantConditionGivenDocblockType>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[! $entity_id]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/abilities/execution.php">
+    <DocblockTypeContradiction>
+      <code><![CDATA[null]]></code>
+      <code><![CDATA[null]]></code>
+      <code><![CDATA[null]]></code>
+      <code><![CDATA[null]]></code>
+    </DocblockTypeContradiction>
+    <InvalidArgument>
+      <code><![CDATA[$results]]></code>
+      <code><![CDATA[[
+					'per_page' => 1,
+					'order_by' => [ 'updated_at' => 'DESC' ],
+				]]]></code>
+      <code><![CDATA[[
+				'per_page' => 1,
+				'order_by' => [ 'updated_at' => 'DESC' ],
+			]]]></code>
+      <code><![CDATA[[
+				'per_page' => 1,
+				'order_by' => [ 'updated_at' => 'DESC' ],
+			]]]></code>
+    </InvalidArgument>
+    <InvalidArrayOffset>
+      <code><![CDATA[$results['selection_provenance']]]></code>
+    </InvalidArrayOffset>
+    <InvalidOperand>
+      <code><![CDATA[$idx]]></code>
+      <code><![CDATA[$idx]]></code>
+      <code><![CDATA[$index]]></code>
+    </InvalidOperand>
+    <MissingClosureParamType>
+      <code><![CDATA[$inner]]></code>
+      <code><![CDATA[$variant]]></code>
+    </MissingClosureParamType>
+    <PossiblyNullArgument>
+      <code><![CDATA[$content_preview]]></code>
+      <code><![CDATA[$content_preview]]></code>
+      <code><![CDATA[$receipt]]></code>
+      <code><![CDATA[$receipt]]></code>
+      <code><![CDATA[$receipt]]></code>
+      <code><![CDATA[$receipt]]></code>
+      <code><![CDATA[$winner_title]]></code>
+      <code><![CDATA[$winner_title]]></code>
+      <code><![CDATA[$winning_variant['title']]]></code>
+      <code><![CDATA[get_post( $block_id )]]></code>
+      <code><![CDATA[get_post( $block_id )]]></code>
+    </PossiblyNullArgument>
+    <PossiblyNullArrayAccess>
+      <code><![CDATA[$receipt['original_content_hash']]]></code>
+      <code><![CDATA[$winner['title']]]></code>
+      <code><![CDATA[$winning_variant['title']]]></code>
+    </PossiblyNullArrayAccess>
+    <PossiblyUndefinedArrayOffset>
+      <code><![CDATA[$results['winner']]]></code>
+    </PossiblyUndefinedArrayOffset>
+    <RedundantCast>
+      <code><![CDATA[(string) $expected_content_hash]]></code>
+      <code><![CDATA[(string) $expected_content_hash]]></code>
+      <code><![CDATA[(string) $request_id]]></code>
+      <code><![CDATA[(string) $request_id]]></code>
+      <code><![CDATA[(string) $request_id]]></code>
+      <code><![CDATA[(string) $request_id]]></code>
+      <code><![CDATA[(string) $request_id]]></code>
+      <code><![CDATA[(string) $request_id]]></code>
+      <code><![CDATA[(string) $request_id]]></code>
+      <code><![CDATA[(string) $request_id]]></code>
+    </RedundantCast>
+    <RedundantCastGivenDocblockType>
+      <code><![CDATA[(int) $idx]]></code>
+      <code><![CDATA[(int) $idx]]></code>
+      <code><![CDATA[(int) $idx]]></code>
+      <code><![CDATA[(int) $idx]]></code>
+      <code><![CDATA[(string) get_post_field( 'post_content', $block_id )]]></code>
+    </RedundantCastGivenDocblockType>
+    <RedundantCondition>
+      <code><![CDATA[! empty( $results['variants'] ) && is_array( $results['variants'] )]]></code>
+      <code><![CDATA[is_array( $results['variants'] )]]></code>
+    </RedundantCondition>
+    <RedundantConditionGivenDocblockType>
+      <code><![CDATA[! empty( $completed )]]></code>
+      <code><![CDATA[! empty( $completed )]]></code>
+      <code><![CDATA[! empty( $completed )]]></code>
+      <code><![CDATA[! empty( $completed )]]></code>
+      <code><![CDATA[! empty( $completed )]]></code>
+      <code><![CDATA[! empty( $completed )]]></code>
+      <code><![CDATA[! empty( $results )]]></code>
+      <code><![CDATA[! empty( $results )]]></code>
+    </RedundantConditionGivenDocblockType>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[! $action]]></code>
+      <code><![CDATA[! $audience_id]]></code>
+      <code><![CDATA[! $audience_id]]></code>
+      <code><![CDATA[! $block_id]]></code>
+      <code><![CDATA[! $block_id]]></code>
+      <code><![CDATA[! $block_id]]></code>
+      <code><![CDATA[! $experiment_id]]></code>
+      <code><![CDATA[! $fallback_content]]></code>
+      <code><![CDATA[! $goal]]></code>
+      <code><![CDATA[! $receipt]]></code>
+      <code><![CDATA[$end_time]]></code>
+      <code><![CDATA[$existing_receipt]]></code>
+      <code><![CDATA[$experiment_id]]></code>
+      <code><![CDATA[$hypothesis]]></code>
+      <code><![CDATA[$start_time]]></code>
+      <code><![CDATA[empty( $annotations )]]></code>
+      <code><![CDATA[empty( $annotations )]]></code>
+      <code><![CDATA[empty( $block_ids )]]></code>
+      <code><![CDATA[empty( $content )]]></code>
+      <code><![CDATA[empty( $inner_blocks[0]['blockName'] )]]></code>
+      <code><![CDATA[empty( $results['variants'] )]]></code>
+      <code><![CDATA[empty( $rules )]]></code>
+      <code><![CDATA[empty( $snapshot )]]></code>
+      <code><![CDATA[empty( $snapshot )]]></code>
+      <code><![CDATA[empty( $title )]]></code>
+      <code><![CDATA[empty( $title )]]></code>
+      <code><![CDATA[empty( $views['variants'] )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/abilities/helpers.php">
+    <PossiblyFalseArgument>
+      <code><![CDATA[$end]]></code>
+    </PossiblyFalseArgument>
+  </file>
+  <file src="inc/abilities/integration.php">
+    <PossiblyFalseArgument>
+      <code><![CDATA[$oldest_allowed]]></code>
+    </PossiblyFalseArgument>
+    <PossiblyFalseOperand>
+      <code><![CDATA[$timestamp]]></code>
+      <code><![CDATA[$timestamp]]></code>
+    </PossiblyFalseOperand>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[! $timestamp]]></code>
+      <code><![CDATA[! $timestamp]]></code>
+      <code><![CDATA[empty( $date )]]></code>
+      <code><![CDATA[empty( $date )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/abilities/namespace.php">
+    <PossiblyFalseArgument>
+      <code><![CDATA[$end]]></code>
+    </PossiblyFalseArgument>
+  </file>
+  <file src="inc/abilities/query.php">
+    <MissingClosureParamType>
+      <code><![CDATA[$f]]></code>
+    </MissingClosureParamType>
+    <PossiblyNullIterator>
+      <code><![CDATA[$query->posts]]></code>
+    </PossiblyNullIterator>
+    <RedundantCondition>
+      <code><![CDATA[! empty( $dimensions )]]></code>
+    </RedundantCondition>
+    <RedundantConditionGivenDocblockType>
+      <code><![CDATA[! is_wp_error( $count_result ) && is_array( $count_result )]]></code>
+      <code><![CDATA[is_array( $count_result )]]></code>
+    </RedundantConditionGivenDocblockType>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[empty( $fields )]]></code>
+      <code><![CDATA[empty( $metrics )]]></code>
+      <code><![CDATA[empty( $post_type )]]></code>
+      <code><![CDATA[empty( $query_string )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/abilities/realtime.php">
+    <RedundantConditionGivenDocblockType>
+      <code><![CDATA[! is_wp_error( $breakdown_result ) && is_array( $breakdown_result )]]></code>
+      <code><![CDATA[! is_wp_error( $previous_result ) && is_array( $previous_result )]]></code>
+      <code><![CDATA[! is_wp_error( $yesterday_result ) && is_array( $yesterday_result )]]></code>
+      <code><![CDATA[is_array( $breakdown_result )]]></code>
+      <code><![CDATA[is_array( $current_result )]]></code>
+      <code><![CDATA[is_array( $current_result )]]></code>
+      <code><![CDATA[is_array( $previous_result )]]></code>
+      <code><![CDATA[is_array( $yesterday_result )]]></code>
+    </RedundantConditionGivenDocblockType>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[$include_breakdown]]></code>
+      <code><![CDATA[$post_id]]></code>
+      <code><![CDATA[$post_id]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/abilities/variants.php">
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[! $type]]></code>
+      <code><![CDATA[empty( $inner_blocks[0]['blockName'] )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/admin/namespace.php">
+    <InvalidArgument>
+      <code><![CDATA[[
+		'headers' => [ 'Content-Type' => 'application/json' ],
+		'body' => wp_json_encode( [
+			'client_id' => Accelerate\get_accelerate_dashboard_oauth2_client_id(),
+			'code' => $code,
+			'grant_type' => 'authorization_code',
+		] ),
+	]]]></code>
+    </InvalidArgument>
+    <MissingFile>
+      <code><![CDATA[require_once ABSPATH . 'wp-admin/admin-footer.php']]></code>
+      <code><![CDATA[require_once ABSPATH . 'wp-admin/admin-header.php']]></code>
+    </MissingFile>
+    <PossiblyInvalidArgument>
+      <code><![CDATA[$_POST['_wpnonce']]]></code>
+      <code><![CDATA[$_POST['_wpnonce']]]></code>
+      <code><![CDATA[filemtime( dirname( Accelerate\PLUGIN_FILE ) . '/build/tailwind.css' )]]></code>
+    </PossiblyInvalidArgument>
+    <PossiblyNullPropertyFetch>
+      <code><![CDATA[$screen->id]]></code>
+      <code><![CDATA[$screen->id]]></code>
+    </PossiblyNullPropertyFetch>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[! $config]]></code>
+      <code><![CDATA[! $connected]]></code>
+      <code><![CDATA[! Accelerate\get_config()]]></code>
+      <code><![CDATA[Accelerate\get_accelerate_dashboard_access_token()]]></code>
+      <code><![CDATA[Accelerate\get_config()]]></code>
+      <code><![CDATA[Accelerate\get_config()]]></code>
+      <code><![CDATA[empty( $_GET['action'] )]]></code>
+      <code><![CDATA[empty( $_GET['code'] )]]></code>
+      <code><![CDATA[empty( $_GET['error'] )]]></code>
+      <code><![CDATA[empty( $_GET['error'] )]]></code>
+      <code><![CDATA[empty( $_GET['widgets'] )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/admin/rest_api/namespace.php">
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[$connected]]></code>
+      <code><![CDATA[empty( $connected )]]></code>
+      <code><![CDATA[empty( Accelerate\get_config() )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/analytics/namespace.php">
+    <MissingClosureParamType>
+      <code><![CDATA[$enabled]]></code>
+    </MissingClosureParamType>
+    <MissingReturnType>
+      <code><![CDATA[enqueue_scripts]]></code>
+      <code><![CDATA[setup]]></code>
+    </MissingReturnType>
+    <PossiblyFalseArgument>
+      <code><![CDATA[wp_json_encode(
+				[
+					'Ready' => false,
+					'Loaded' => false,
+					'Consent' => [
+						'CookiePrefix' => $consent_cookie_prefix,
+						'Enabled' => $consent_enabled,
+						'Allowed' => array_values( (array) $consent_always_allowed ),
+					],
+					'Config' => [
+						'LogEndpoint' => defined( 'ALTIS_ACCELERATE_LOG_ENDPOINT' ) ? ALTIS_ACCELERATE_LOG_ENDPOINT : 'https://eu.accelerate.altis.cloud/log',
+						'AppId' => get_config()['app_id'],
+						'ExcludeBots' => $exclude_bots,
+					],
+					'OutboundTracking' => Utils\is_feature_enabled( 'outbound_tracking' ),
+					'Noop' => $noop,
+					'Data' => (object) get_client_side_data(),
+					'Audiences' => Audiences\get_audience_config(),
+				]
+			)]]></code>
+    </PossiblyFalseArgument>
+    <PossiblyNullArgument>
+      <code><![CDATA[get_queried_object()->post_author]]></code>
+    </PossiblyNullArgument>
+    <PossiblyNullArrayAccess>
+      <code><![CDATA[get_config()['app_id']]]></code>
+    </PossiblyNullArrayAccess>
+    <PossiblyNullPropertyFetch>
+      <code><![CDATA[get_queried_object()->post_author]]></code>
+      <code><![CDATA[get_queried_object()->post_type]]></code>
+      <code><![CDATA[get_queried_object()->slug]]></code>
+      <code><![CDATA[get_queried_object()->taxonomy]]></code>
+      <code><![CDATA[get_queried_object()->user_nicename]]></code>
+    </PossiblyNullPropertyFetch>
+    <RedundantCast>
+      <code><![CDATA[(array) $consent_always_allowed]]></code>
+    </RedundantCast>
+    <UndefinedMagicPropertyFetch>
+      <code><![CDATA[get_queried_object()->post_author]]></code>
+      <code><![CDATA[get_queried_object()->post_type]]></code>
+      <code><![CDATA[get_queried_object()->slug]]></code>
+      <code><![CDATA[get_queried_object()->slug]]></code>
+      <code><![CDATA[get_queried_object()->taxonomy]]></code>
+      <code><![CDATA[get_queried_object()->taxonomy]]></code>
+      <code><![CDATA[get_queried_object()->user_nicename]]></code>
+    </UndefinedMagicPropertyFetch>
+    <UndefinedPropertyFetch>
+      <code><![CDATA[get_queried_object()->post_author]]></code>
+      <code><![CDATA[get_queried_object()->post_type]]></code>
+      <code><![CDATA[get_queried_object()->slug]]></code>
+      <code><![CDATA[get_queried_object()->taxonomy]]></code>
+      <code><![CDATA[get_queried_object()->user_nicename]]></code>
+    </UndefinedPropertyFetch>
+  </file>
+  <file src="inc/api/class-filter.php">
+    <MissingConstructor>
+      <code><![CDATA[$audience]]></code>
+      <code><![CDATA[$path]]></code>
+      <code><![CDATA[$search]]></code>
+      <code><![CDATA[$type]]></code>
+      <code><![CDATA[$user]]></code>
+    </MissingConstructor>
+  </file>
+  <file src="inc/api/namespace.php">
+    <DeprecatedFunction>
+      <code><![CDATA[Telemetry\maybe_track_activation_event( $query->posts[ $i ]['subtype']['label'] . ' View', [
+					'title' => $query->posts[ $i ]['title'],
+					'thumbnail' => $query->posts[ $i ]['thumbnail'],
+					'variants' => $query->posts[ $i ]['variants'],
+					'views' => $query->posts[ $i ]['views'],
+				] )]]></code>
+      <code><![CDATA[Telemetry\maybe_track_activation_event( 'Broadcast View', [
+					'title' => $query->posts[ $i ]['title'],
+					'thumbnail' => $query->posts[ $i ]['thumbnail'],
+					'blocks' => count( $query->posts[ $i ]['blocks'] ),
+					'views' => $query->posts[ $i ]['views'],
+				] )]]></code>
+    </DeprecatedFunction>
+    <FalsableReturnStatement>
+      <code><![CDATA[$thumbnail]]></code>
+    </FalsableReturnStatement>
+    <InvalidArgument>
+      <code><![CDATA[$id]]></code>
+    </InvalidArgument>
+    <InvalidFalsableReturnType>
+      <code><![CDATA[string]]></code>
+    </InvalidFalsableReturnType>
+    <InvalidPropertyAssignmentValue>
+      <code><![CDATA[$query->posts]]></code>
+      <code><![CDATA[$query->posts]]></code>
+      <code><![CDATA[$query->posts]]></code>
+      <code><![CDATA[$query->posts]]></code>
+      <code><![CDATA[$query->posts]]></code>
+      <code><![CDATA[$query->posts]]></code>
+      <code><![CDATA[$query->posts]]></code>
+    </InvalidPropertyAssignmentValue>
+    <InvalidReturnStatement>
+      <code><![CDATA[$relativized]]></code>
+    </InvalidReturnStatement>
+    <InvalidReturnType>
+      <code><![CDATA[array]]></code>
+    </InvalidReturnType>
+    <MissingClosureParamType>
+      <code><![CDATA[$a]]></code>
+      <code><![CDATA[$aggs]]></code>
+      <code><![CDATA[$b]]></code>
+      <code><![CDATA[$fields]]></code>
+      <code><![CDATA[$res]]></code>
+      <code><![CDATA[$res]]></code>
+    </MissingClosureParamType>
+    <MissingClosureReturnType>
+      <code><![CDATA[function ( $a, $b ) {]]></code>
+      <code><![CDATA[function ( array $agg_options ) use ( $base_where, $time_where, $query_params ) {]]></code>
+    </MissingClosureReturnType>
+    <MissingParamType>
+      <code><![CDATA[$height]]></code>
+      <code><![CDATA[$width]]></code>
+    </MissingParamType>
+    <PossiblyFalseArgument>
+      <code><![CDATA[$bucket_end]]></code>
+      <code><![CDATA[$bucket_start]]></code>
+      <code><![CDATA[$bucket_start]]></code>
+      <code><![CDATA[$end]]></code>
+      <code><![CDATA[$end]]></code>
+      <code><![CDATA[$end]]></code>
+      <code><![CDATA[$end]]></code>
+      <code><![CDATA[$start]]></code>
+      <code><![CDATA[$start]]></code>
+      <code><![CDATA[$start]]></code>
+      <code><![CDATA[$start]]></code>
+      <code><![CDATA[$version]]></code>
+    </PossiblyFalseArgument>
+    <PossiblyFalseOperand>
+      <code><![CDATA[parse_url( $base_url, PHP_URL_SCHEME )]]></code>
+    </PossiblyFalseOperand>
+    <PossiblyInvalidArgument>
+      <code><![CDATA[$resolution]]></code>
+      <code><![CDATA[$url]]></code>
+      <code><![CDATA[$url]]></code>
+    </PossiblyInvalidArgument>
+    <PossiblyInvalidArrayAccess>
+      <code><![CDATA[$query->posts[ $i ]['blocks']]]></code>
+      <code><![CDATA[$query->posts[ $i ]['subtype']]]></code>
+      <code><![CDATA[$query->posts[ $i ]['thumbnail']]]></code>
+      <code><![CDATA[$query->posts[ $i ]['thumbnail']]]></code>
+      <code><![CDATA[$query->posts[ $i ]['title']]]></code>
+      <code><![CDATA[$query->posts[ $i ]['title']]]></code>
+      <code><![CDATA[$query->posts[ $i ]['variants']]]></code>
+      <code><![CDATA[$query->posts[ $i ]['views']]]></code>
+      <code><![CDATA[$query->posts[ $i ]['views']]]></code>
+    </PossiblyInvalidArrayAccess>
+    <PossiblyInvalidArrayAssignment>
+      <code><![CDATA[$query->posts[ $i ]['blocks']]]></code>
+      <code><![CDATA[$query->posts[ $i ]['lift']]]></code>
+      <code><![CDATA[$query->posts[ $i ]['parent']]]></code>
+    </PossiblyInvalidArrayAssignment>
+    <PossiblyNullArgument>
+      <code><![CDATA[$post_ids]]></code>
+      <code><![CDATA[$query->posts]]></code>
+      <code><![CDATA[$query_not_in->posts]]></code>
+      <code><![CDATA[$request['end']]]></code>
+      <code><![CDATA[$request['end']]]></code>
+      <code><![CDATA[$request['end']]]></code>
+      <code><![CDATA[$request['end']]]></code>
+      <code><![CDATA[$request['end']]]></code>
+      <code><![CDATA[$request['fields'] ?? '']]></code>
+      <code><![CDATA[$request['interval']]]></code>
+      <code><![CDATA[$request['interval']]]></code>
+      <code><![CDATA[$request['segments'] ?? '']]></code>
+      <code><![CDATA[$request['start']]]></code>
+      <code><![CDATA[$request['start']]]></code>
+      <code><![CDATA[$request['start']]]></code>
+      <code><![CDATA[$request['start']]]></code>
+      <code><![CDATA[$request['start']]]></code>
+    </PossiblyNullArgument>
+    <PossiblyNullArrayAccess>
+      <code><![CDATA[$query->posts[ $i ]['subtype']['label']]]></code>
+    </PossiblyNullArrayAccess>
+    <PossiblyNullIterator>
+      <code><![CDATA[$query->posts]]></code>
+      <code><![CDATA[$query->posts]]></code>
+    </PossiblyNullIterator>
+    <PossiblyNullOperand>
+      <code><![CDATA[parse_url( $base_url, PHP_URL_SCHEME )]]></code>
+    </PossiblyNullOperand>
+    <PossiblyNullPropertyFetch>
+      <code><![CDATA[get_post_type_object( $post->post_type )->labels]]></code>
+      <code><![CDATA[get_post_type_object( $post->post_type )->labels->singular_name]]></code>
+      <code><![CDATA[get_post_type_object( $post->post_type )->public]]></code>
+    </PossiblyNullPropertyFetch>
+    <RedundantCastGivenDocblockType>
+      <code><![CDATA[(int) $end]]></code>
+      <code><![CDATA[(int) $end]]></code>
+      <code><![CDATA[(int) $end]]></code>
+      <code><![CDATA[(int) $end]]></code>
+      <code><![CDATA[(int) $end]]></code>
+      <code><![CDATA[(int) $end]]></code>
+      <code><![CDATA[(int) $end]]></code>
+      <code><![CDATA[(int) $end]]></code>
+      <code><![CDATA[(int) $start]]></code>
+      <code><![CDATA[(int) $start]]></code>
+      <code><![CDATA[(int) $start]]></code>
+      <code><![CDATA[(int) $start]]></code>
+      <code><![CDATA[(int) $start]]></code>
+      <code><![CDATA[(int) $start]]></code>
+    </RedundantCastGivenDocblockType>
+    <RedundantConditionGivenDocblockType>
+      <code><![CDATA[is_array( $engaged_res )]]></code>
+    </RedundantConditionGivenDocblockType>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[! $broadcasts->posts]]></code>
+      <code><![CDATA[$cache]]></code>
+      <code><![CDATA[$cache]]></code>
+      <code><![CDATA[$cache]]></code>
+      <code><![CDATA[$cache]]></code>
+      <code><![CDATA[$fields]]></code>
+      <code><![CDATA[$first_seen_raw]]></code>
+      <code><![CDATA[$first_seen_ts]]></code>
+      <code><![CDATA[$request['filter']]]></code>
+      <code><![CDATA[$request['filter']]]></code>
+      <code><![CDATA[$request['filter']]]></code>
+      <code><![CDATA[$request['filter']]]></code>
+      <code><![CDATA[$request['include']]]></code>
+      <code><![CDATA[$request['page']]]></code>
+      <code><![CDATA[$request['search']]]></code>
+      <code><![CDATA[$request['type']]]></code>
+      <code><![CDATA[$request['type']]]></code>
+      <code><![CDATA[$request['user']]]></code>
+      <code><![CDATA[empty( $aggregation )]]></code>
+      <code><![CDATA[empty( $filter->audience )]]></code>
+      <code><![CDATA[empty( $filter->dimensions )]]></code>
+      <code><![CDATA[empty( $filter->include )]]></code>
+      <code><![CDATA[empty( $filter->include )]]></code>
+      <code><![CDATA[empty( $filter->include )]]></code>
+      <code><![CDATA[empty( $filter->path )]]></code>
+      <code><![CDATA[empty( $request['include'] )]]></code>
+      <code><![CDATA[get_post_thumbnail_id( $post )]]></code>
+    </RiskyTruthyFalsyComparison>
+    <UndefinedMethod>
+      <code><![CDATA[$query->posts[ $i ]]]></code>
+      <code><![CDATA[$query->posts[ $i ]]]></code>
+      <code><![CDATA[$query->posts[ $i ]]]></code>
+      <code><![CDATA[$query->posts[ $i ]]]></code>
+      <code><![CDATA[$query->posts[ $i ]]]></code>
+      <code><![CDATA[$query->posts[ $i ]]]></code>
+      <code><![CDATA[$query->posts[ $i ]]]></code>
+      <code><![CDATA[$query->posts[ $i ]]]></code>
+      <code><![CDATA[$query->posts[ $i ]]]></code>
+      <code><![CDATA[$query->posts[ $i ]]]></code>
+      <code><![CDATA[$query->posts[ $i ]]]></code>
+      <code><![CDATA[$query->posts[ $i ]]]></code>
+      <code><![CDATA[$query->posts[ $i ]]]></code>
+      <code><![CDATA[$query->posts[ $i ]]]></code>
+      <code><![CDATA[$query->posts[ $i ]]]></code>
+    </UndefinedMethod>
+  </file>
+  <file src="inc/api/remote.php">
+    <PossiblyFalseArgument>
+      <code><![CDATA[$end]]></code>
+      <code><![CDATA[$start]]></code>
+    </PossiblyFalseArgument>
+    <PossiblyInvalidPropertyFetch>
+      <code><![CDATA[$totals->views]]></code>
+      <code><![CDATA[$totals->visitors]]></code>
+    </PossiblyInvalidPropertyFetch>
+    <PossiblyNullArgument>
+      <code><![CDATA[$request['end']]]></code>
+      <code><![CDATA[$request['ids'] ?? []]]></code>
+      <code><![CDATA[$request['start']]]></code>
+    </PossiblyNullArgument>
+    <PossiblyNullArrayAccess>
+      <code><![CDATA[$request['ids'] ?? []]]></code>
+    </PossiblyNullArrayAccess>
+    <PossiblyNullArrayOffset>
+      <code><![CDATA[$periods]]></code>
+    </PossiblyNullArrayOffset>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[! $config]]></code>
+      <code><![CDATA[! $domain]]></code>
+      <code><![CDATA[! $signature_header]]></code>
+      <code><![CDATA[! $timestamp_header]]></code>
+      <code><![CDATA[$request['include']]]></code>
+      <code><![CDATA[$request['page']]]></code>
+      <code><![CDATA[$request['search']]]></code>
+      <code><![CDATA[$request['type']]]></code>
+      <code><![CDATA[$request['user']]]></code>
+      <code><![CDATA[empty( $parsed['query'] )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/audiences/namespace.php">
+    <InvalidNullableReturnType>
+      <code><![CDATA[array]]></code>
+    </InvalidNullableReturnType>
+    <MissingParamType>
+      <code><![CDATA[$post]]></code>
+    </MissingParamType>
+    <MissingReturnType>
+      <code><![CDATA[admin_enqueue_scripts]]></code>
+      <code><![CDATA[admin_page]]></code>
+      <code><![CDATA[modal_portal]]></code>
+      <code><![CDATA[pre_get_posts]]></code>
+      <code><![CDATA[register_default_event_data_maps]]></code>
+      <code><![CDATA[register_field]]></code>
+      <code><![CDATA[register_post_type]]></code>
+      <code><![CDATA[register_scripts]]></code>
+      <code><![CDATA[save_post]]></code>
+      <code><![CDATA[setup]]></code>
+    </MissingReturnType>
+    <NullableReturnStatement>
+      <code><![CDATA[$audiences->posts]]></code>
+    </NullableReturnStatement>
+    <PossiblyFalseArgument>
+      <code><![CDATA[wp_json_encode( $fields )]]></code>
+      <code><![CDATA[wp_json_encode( (object) [] )]]></code>
+      <code><![CDATA[wp_json_encode( plugins_url( 'build', dirname( __FILE__, 2 ) ) )]]></code>
+    </PossiblyFalseArgument>
+    <PossiblyNullArgument>
+      <code><![CDATA[$args]]></code>
+      <code><![CDATA[$since]]></code>
+    </PossiblyNullArgument>
+    <PossiblyNullPropertyFetch>
+      <code><![CDATA[get_current_screen()->id]]></code>
+    </PossiblyNullPropertyFetch>
+    <RedundantCondition>
+      <code><![CDATA[DOING_AUTOSAVE]]></code>
+    </RedundantCondition>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[$cache]]></code>
+      <code><![CDATA[$column]]></code>
+      <code><![CDATA[$is_array]]></code>
+      <code><![CDATA[$is_array]]></code>
+      <code><![CDATA[$is_array]]></code>
+      <code><![CDATA[$is_array]]></code>
+      <code><![CDATA[$is_array]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/audiences/rest_api/class-posts-controller.php">
+    <PossiblyNullArgument>
+      <code><![CDATA[$post_type->cap->read]]></code>
+    </PossiblyNullArgument>
+    <PossiblyNullPropertyFetch>
+      <code><![CDATA[$post_type->cap]]></code>
+      <code><![CDATA[$post_type->cap->read]]></code>
+    </PossiblyNullPropertyFetch>
+    <PropertyNotSetInConstructor>
+      <code><![CDATA[Posts_Controller]]></code>
+      <code><![CDATA[Posts_Controller]]></code>
+      <code><![CDATA[Posts_Controller]]></code>
+      <code><![CDATA[Posts_Controller]]></code>
+    </PropertyNotSetInConstructor>
+  </file>
+  <file src="inc/audiences/rest_api/namespace.php">
+    <MissingClosureParamType>
+      <code><![CDATA[$value]]></code>
+    </MissingClosureParamType>
+    <MissingReturnType>
+      <code><![CDATA[init]]></code>
+      <code><![CDATA[setup]]></code>
+    </MissingReturnType>
+    <PossiblyNullArgument>
+      <code><![CDATA[$audience]]></code>
+      <code><![CDATA[$request['field']]]></code>
+      <code><![CDATA[$type->cap->edit_posts]]></code>
+      <code><![CDATA[$type->cap->read]]></code>
+    </PossiblyNullArgument>
+    <PossiblyNullPropertyFetch>
+      <code><![CDATA[$type->cap]]></code>
+      <code><![CDATA[$type->cap]]></code>
+      <code><![CDATA[$type->cap->edit_posts]]></code>
+      <code><![CDATA[$type->cap->read]]></code>
+    </PossiblyNullPropertyFetch>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[$audience]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/blocks/broadcast/register.php">
+    <MissingReturnType>
+      <code><![CDATA[enqueue_assets]]></code>
+      <code><![CDATA[setup]]></code>
+    </MissingReturnType>
+    <PossiblyInvalidArgument>
+      <code><![CDATA[function( WP_Post $block ) use ( $client_id ) : string {
+		$content = $block->post_type === 'wp_block'
+			? sprintf( '<!-- wp:block {"ref":%1$d} /-->', $block->ID )
+			: $block->post_content;
+		return sprintf(
+			'<template data-id="%1$d" data-parent-id="%2$s">%3$s</template>',
+			$block->ID,
+			$client_id,
+			$content
+		);
+	}]]></code>
+    </PossiblyInvalidArgument>
+    <PossiblyNullArgument>
+      <code><![CDATA[$block['script']]]></code>
+      <code><![CDATA[$blocks->posts]]></code>
+      <code><![CDATA[$broadcast_id]]></code>
+      <code><![CDATA[$client_id]]></code>
+      <code><![CDATA[$client_id]]></code>
+      <code><![CDATA[$client_id]]></code>
+    </PossiblyNullArgument>
+    <PossiblyNullArrayAccess>
+      <code><![CDATA[$block['script']]]></code>
+    </PossiblyNullArrayAccess>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[empty( $align )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/blocks/namespace.php">
+    <InvalidReturnStatement>
+      <code><![CDATA[$block_posts[ $client_id ]]]></code>
+      <code><![CDATA[str_replace( 'altis/', '', $type )]]></code>
+    </InvalidReturnStatement>
+    <InvalidReturnType>
+      <code><![CDATA[string]]></code>
+    </InvalidReturnType>
+    <MissingClosureReturnType>
+      <code><![CDATA[function ( $data, $row ) use ( $args ) {]]></code>
+    </MissingClosureReturnType>
+    <MissingReturnType>
+      <code><![CDATA[setup]]></code>
+    </MissingReturnType>
+    <PossiblyFalseArgument>
+      <code><![CDATA[$json]]></code>
+      <code><![CDATA[wp_json_encode( (object) Experiments\get_goals() )]]></code>
+      <code><![CDATA[wp_json_encode( plugins_url( 'build', Accelerate\PLUGIN_FILE ) )]]></code>
+    </PossiblyFalseArgument>
+    <PossiblyInvalidArgument>
+      <code><![CDATA[$args]]></code>
+    </PossiblyInvalidArgument>
+    <PossiblyNullArgument>
+      <code><![CDATA[$post->ID]]></code>
+      <code><![CDATA[$ui['script']]]></code>
+    </PossiblyNullArgument>
+    <PossiblyNullArrayAccess>
+      <code><![CDATA[$data['script']]]></code>
+      <code><![CDATA[$ui['script']]]></code>
+    </PossiblyNullArrayAccess>
+    <PossiblyNullPropertyFetch>
+      <code><![CDATA[$post->ID]]></code>
+    </PossiblyNullPropertyFetch>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[! $result]]></code>
+      <code><![CDATA[$cache]]></code>
+      <code><![CDATA[empty( $query->posts )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/blocks/rest_api/class-posts-controller.php">
+    <ArgumentTypeCoercion>
+      <code><![CDATA[$this->namespace]]></code>
+      <code><![CDATA[$this->namespace]]></code>
+    </ArgumentTypeCoercion>
+    <InvalidScalarArgument>
+      <code><![CDATA[$id]]></code>
+    </InvalidScalarArgument>
+    <PossiblyNullArgument>
+      <code><![CDATA[$post->post_content]]></code>
+      <code><![CDATA[$post_type->cap->read]]></code>
+    </PossiblyNullArgument>
+    <PossiblyNullPropertyFetch>
+      <code><![CDATA[$post->post_content]]></code>
+      <code><![CDATA[$post_type->cap]]></code>
+      <code><![CDATA[$post_type->cap->read]]></code>
+    </PossiblyNullPropertyFetch>
+    <PropertyNotSetInConstructor>
+      <code><![CDATA[Posts_Controller]]></code>
+      <code><![CDATA[Posts_Controller]]></code>
+      <code><![CDATA[Posts_Controller]]></code>
+      <code><![CDATA[Posts_Controller]]></code>
+    </PropertyNotSetInConstructor>
+    <RedundantCastGivenDocblockType>
+      <code><![CDATA[(int) $id]]></code>
+    </RedundantCastGivenDocblockType>
+  </file>
+  <file src="inc/blocks/rest_api/namespace.php">
+    <InvalidReturnStatement>
+      <code><![CDATA[rest_ensure_response( $views )]]></code>
+    </InvalidReturnStatement>
+    <InvalidReturnType>
+      <code><![CDATA[WP_REST_Response]]></code>
+    </InvalidReturnType>
+    <MissingReturnType>
+      <code><![CDATA[setup]]></code>
+    </MissingReturnType>
+    <PossiblyNullArgument>
+      <code><![CDATA[$block_id]]></code>
+      <code><![CDATA[$type->cap->read]]></code>
+    </PossiblyNullArgument>
+    <PossiblyNullPropertyFetch>
+      <code><![CDATA[$type->cap]]></code>
+      <code><![CDATA[$type->cap->read]]></code>
+    </PossiblyNullPropertyFetch>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[$request->get_param( 'end' )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/blocks/shim/register.php">
+    <MissingReturnType>
+      <code><![CDATA[setup]]></code>
+    </MissingReturnType>
+    <PossiblyInvalidArgument>
+      <code><![CDATA[$block['attrs']['content'] ?? []]]></code>
+    </PossiblyInvalidArgument>
+    <PossiblyNullArgument>
+      <code><![CDATA[$inner_content]]></code>
+    </PossiblyNullArgument>
+  </file>
+  <file src="inc/blueprints/class-blueprint.php">
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[$this->get_field( 'goal' )]]></code>
+      <code><![CDATA[$this->get_field( 'status' )]]></code>
+      <code><![CDATA[$this->get_field( 'type' )]]></code>
+      <code><![CDATA[empty( $raw )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/blueprints/namespace.php">
+    <MissingReturnType>
+      <code><![CDATA[admin_enqueue_scripts]]></code>
+      <code><![CDATA[enqueue_editor_assets]]></code>
+      <code><![CDATA[ensure_blueprints_table]]></code>
+      <code><![CDATA[register_rest_routes]]></code>
+      <code><![CDATA[register_scripts]]></code>
+      <code><![CDATA[setup]]></code>
+    </MissingReturnType>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[$request['status']]]></code>
+      <code><![CDATA[$request['type']]]></code>
+      <code><![CDATA[empty( $variant['audience'] )]]></code>
+      <code><![CDATA[empty( $variant['audience'] )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/broadcast/class-posts-controller.php">
+    <PropertyNotSetInConstructor>
+      <code><![CDATA[Posts_Controller]]></code>
+      <code><![CDATA[Posts_Controller]]></code>
+      <code><![CDATA[Posts_Controller]]></code>
+    </PropertyNotSetInConstructor>
+  </file>
+  <file src="inc/broadcast/namespace.php">
+    <MissingClosureParamType>
+      <code><![CDATA[$value]]></code>
+    </MissingClosureParamType>
+    <PossiblyFalseArgument>
+      <code><![CDATA[wp_json_encode( $args )]]></code>
+    </PossiblyFalseArgument>
+    <PossiblyInvalidArgument>
+      <code><![CDATA[function ( WP_Post_Type $post_type ) {
+		return [
+			'name' => $post_type->name,
+			'label' => $post_type->labels->name,
+			'singular_label' => $post_type->labels->singular_name,
+		];
+	}]]></code>
+    </PossiblyInvalidArgument>
+  </file>
+  <file src="inc/dashboard/namespace.php">
+    <InvalidReturnType>
+      <code><![CDATA[void]]></code>
+    </InvalidReturnType>
+    <MissingReturnType>
+      <code><![CDATA[render_analytics_page]]></code>
+      <code><![CDATA[render_styleguide_page]]></code>
+      <code><![CDATA[setup]]></code>
+    </MissingReturnType>
+    <PossiblyFalseArgument>
+      <code><![CDATA[get_the_ID()]]></code>
+    </PossiblyFalseArgument>
+    <PossiblyFalseOperand>
+      <code><![CDATA[$hook]]></code>
+      <code><![CDATA[$styleguide_hook]]></code>
+    </PossiblyFalseOperand>
+    <PossiblyInvalidArgument>
+      <code><![CDATA[$_GET['page']]]></code>
+      <code><![CDATA[filemtime( dirname( Accelerate\PLUGIN_FILE ) . '/build/tailwind.css' )]]></code>
+      <code><![CDATA[filemtime( dirname( Accelerate\PLUGIN_FILE ) . '/build/tailwind.css' )]]></code>
+    </PossiblyInvalidArgument>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[Accelerate\get_accelerate_dashboard_access_token()]]></code>
+      <code><![CDATA[Accelerate\get_config()]]></code>
+      <code><![CDATA[empty( $auth_key )]]></code>
+      <code><![CDATA[empty( $css )]]></code>
+      <code><![CDATA[empty( Accelerate\get_accelerate_dashboard_access_token() )]]></code>
+      <code><![CDATA[empty( Accelerate\get_config() )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/experiments/class-experiment-query.php">
+    <LessSpecificImplementedReturnType>
+      <code><![CDATA[array{ 0: string, 1: mixed[] }|WP_Error]]></code>
+    </LessSpecificImplementedReturnType>
+    <PossiblyNullArgument>
+      <code><![CDATA[$results]]></code>
+      <code><![CDATA[$results]]></code>
+    </PossiblyNullArgument>
+  </file>
+  <file src="inc/experiments/class-experiment.php">
+    <InvalidArgument>
+      <code><![CDATA[[
+				'per_page'      => 1,
+				'order_by'      => [ 'created_at' => 'DESC' ],
+				'no_found_rows' => true,
+			]]]></code>
+    </InvalidArgument>
+    <LessSpecificReturnStatement>
+      <code><![CDATA[[
+			'id'                   => $this->get_id(),
+			'subject_post_id'      => $this->get_subject_post_id(),
+			'test_id'              => $this->get_test_id(),
+			'type'                 => $this->get_type(),
+			'status'               => $this->get_status(),
+			'title'                => $this->get_title(),
+			'goal'                 => $this->get_goal(),
+			'traffic_percentage'   => $this->get_traffic_percentage(),
+			'variant_traffic_percentage' => $this->get_variant_traffic_percentage(),
+			'test_mode'            => $this->get_test_mode(),
+			'test_phase'           => $this->get_test_phase(),
+			'confirmatory_baseline' => $this->get_confirmatory_baseline(),
+			'results'              => $this->get_results(),
+			'annotations'          => $this->get_annotations(),
+			'start_time'           => $this->get_start_time(),
+			'end_time'             => $this->get_end_time(),
+			'created_at'           => $this->get_created_at(),
+			'updated_at'           => $this->get_updated_at(),
+		]]]></code>
+    </LessSpecificReturnStatement>
+    <MethodSignatureMismatch>
+      <code><![CDATA[$where]]></code>
+    </MethodSignatureMismatch>
+    <MoreSpecificImplementedParamType>
+      <code><![CDATA[$args]]></code>
+    </MoreSpecificImplementedParamType>
+    <MoreSpecificReturnType>
+      <code><![CDATA[array{
+	 *     id: int|null,
+	 *     subject_post_id: int,
+	 *     test_id: string,
+	 *     type: 'abtest'|'personalization',
+	 *     status: 'draft'|'running'|'paused'|'completed',
+	 *     title: string,
+	 *     goal: string,
+	 *     traffic_percentage: int,
+	 *     variant_traffic_percentage: float[],
+	 *     test_mode: string,
+	 *     test_phase: string,
+	 *     confirmatory_baseline: int[],
+	 *     results: array{ timestamp?: int, winning?: int|null, winner?: int|null, aggs?: array<int, array{ impressions?: int, conversions?: int }>, variants?: array<int, array{ value?: mixed, size?: int, hits?: int, rate?: float, p?: float|null }> },
+	 *     annotations: array<string, string>,
+	 *     start_time: int|null,
+	 *     end_time: int|null,
+	 *     created_at: string,
+	 *     updated_at: string,
+	 * }]]></code>
+    </MoreSpecificReturnType>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[$snapshot]]></code>
+      <code><![CDATA[empty( $raw )]]></code>
+      <code><![CDATA[empty( $raw )]]></code>
+      <code><![CDATA[empty( $raw )]]></code>
+      <code><![CDATA[empty( $raw )]]></code>
+      <code><![CDATA[empty( $raw )]]></code>
+    </RiskyTruthyFalsyComparison>
+    <UnsafeInstantiation>
+      <code><![CDATA[new static()]]></code>
+    </UnsafeInstantiation>
+  </file>
+  <file src="inc/experiments/class-experiments-command.php">
+    <MissingReturnType>
+      <code><![CDATA[migrate]]></code>
+    </MissingReturnType>
+    <MoreSpecificImplementedParamType>
+      <code><![CDATA[$model]]></code>
+      <code><![CDATA[$model]]></code>
+    </MoreSpecificImplementedParamType>
+  </file>
+  <file src="inc/experiments/featured-images/namespace.php">
+    <InvalidArrayOffset>
+      <code><![CDATA[[
+				Utils\get_asset_url( 'featured-images.js' ) => [
+					'wp-plugins',
+					'wp-blocks',
+					'wp-i18n',
+					'wp-editor',
+					'wp-components',
+					'wp-core-data',
+					'wp-edit-post',
+					'moment',
+				],
+			]]]></code>
+    </InvalidArrayOffset>
+    <MissingClosureParamType>
+      <code><![CDATA[$post_id]]></code>
+      <code><![CDATA[$type]]></code>
+      <code><![CDATA[$value]]></code>
+    </MissingClosureParamType>
+    <MissingReturnType>
+      <code><![CDATA[init]]></code>
+    </MissingReturnType>
+  </file>
+  <file src="inc/experiments/migration.php">
+    <PossiblyNullIterator>
+      <code><![CDATA[$query->posts]]></code>
+    </PossiblyNullIterator>
+  </file>
+  <file src="inc/experiments/namespace.php">
+    <ArgumentTypeCoercion>
+      <code><![CDATA[$conversions]]></code>
+    </ArgumentTypeCoercion>
+    <FalsableReturnStatement>
+      <code><![CDATA[ob_get_clean()]]></code>
+    </FalsableReturnStatement>
+    <InvalidArgument>
+      <code><![CDATA[$results]]></code>
+    </InvalidArgument>
+    <InvalidArrayAccess>
+      <code><![CDATA[$item[2]]]></code>
+    </InvalidArrayAccess>
+    <InvalidReturnStatement>
+      <code><![CDATA[update_post_meta( $post_id, '_altis_ab_test_' . $test_id . '_variants', $variants )]]></code>
+    </InvalidReturnStatement>
+    <InvalidReturnType>
+      <code><![CDATA[bool]]></code>
+    </InvalidReturnType>
+    <MissingClosureParamType>
+      <code><![CDATA[$post]]></code>
+      <code><![CDATA[$value]]></code>
+      <code><![CDATA[$value]]></code>
+      <code><![CDATA[$value]]></code>
+    </MissingClosureParamType>
+    <MissingClosureReturnType>
+      <code><![CDATA[function ( $value, int $post_id, array $args ) {]]></code>
+      <code><![CDATA[function ( $variant ) use ( $test, $post_id, $args ) {]]></code>
+    </MissingClosureReturnType>
+    <MissingReturnType>
+      <code><![CDATA[end_ab_test_for_post]]></code>
+      <code><![CDATA[enqueue_overview_assets]]></code>
+      <code><![CDATA[enqueue_scripts]]></code>
+      <code><![CDATA[ensure_experiments_table]]></code>
+      <code><![CDATA[handle_backfill_cron]]></code>
+      <code><![CDATA[handle_post_ab_test_cron]]></code>
+      <code><![CDATA[maybe_run_backfill]]></code>
+      <code><![CDATA[register_admin_page]]></code>
+      <code><![CDATA[register_post_ab_test]]></code>
+      <code><![CDATA[register_post_ab_tests_rest_fields]]></code>
+      <code><![CDATA[render_admin_page]]></code>
+      <code><![CDATA[reorder_admin_submenu]]></code>
+      <code><![CDATA[save_ab_test_results_for_post]]></code>
+      <code><![CDATA[send_post_ab_test_notification]]></code>
+      <code><![CDATA[setup]]></code>
+      <code><![CDATA[update_ab_test_end_time_for_post]]></code>
+      <code><![CDATA[update_ab_test_results_for_post]]></code>
+      <code><![CDATA[update_ab_test_start_time_for_post]]></code>
+      <code><![CDATA[update_ab_test_traffic_percentage_for_post]]></code>
+      <code><![CDATA[update_ab_test_variant_traffic_percentage_for_post]]></code>
+      <code><![CDATA[update_has_ab_test_ended_for_post]]></code>
+      <code><![CDATA[update_is_ab_test_paused_for_post]]></code>
+      <code><![CDATA[update_is_ab_test_started_for_post]]></code>
+    </MissingReturnType>
+    <PossiblyFalseArgument>
+      <code><![CDATA[wp_json_encode( $js_data )]]></code>
+      <code><![CDATA[wp_json_encode( $variant_output, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES )]]></code>
+      <code><![CDATA[wp_json_encode( (object) get_goals() )]]></code>
+      <code><![CDATA[wp_json_encode( array_values( $variant_weights ) )]]></code>
+      <code><![CDATA[wp_json_encode( plugins_url( 'build', Accelerate\PLUGIN_FILE ) )]]></code>
+      <code><![CDATA[wp_json_encode( plugins_url( 'build', Accelerate\PLUGIN_FILE ) )]]></code>
+    </PossiblyFalseArgument>
+    <PossiblyFalseOperand>
+      <code><![CDATA[$hook]]></code>
+    </PossiblyFalseOperand>
+    <PossiblyInvalidArgument>
+      <code><![CDATA[filemtime( dirname( Accelerate\PLUGIN_FILE ) . '/build/tailwind.css' )]]></code>
+    </PossiblyInvalidArgument>
+    <PossiblyNullArgument>
+      <code><![CDATA[$post->post_title]]></code>
+    </PossiblyNullArgument>
+    <PossiblyNullIterator>
+      <code><![CDATA[$posts->posts]]></code>
+    </PossiblyNullIterator>
+    <PossiblyNullOperand>
+      <code><![CDATA[get_edit_post_link( $post_id, 'db' )]]></code>
+    </PossiblyNullOperand>
+    <PossiblyNullPropertyFetch>
+      <code><![CDATA[$post->post_author]]></code>
+      <code><![CDATA[$post->post_title]]></code>
+      <code><![CDATA[get_current_screen()->post_type]]></code>
+    </PossiblyNullPropertyFetch>
+    <RedundantCast>
+      <code><![CDATA[(bool) is_ab_test_paused_for_post( $test_id, $post_id )]]></code>
+      <code><![CDATA[(bool) is_ab_test_started_for_post( $test_id, $post_id )]]></code>
+      <code><![CDATA[(int) get_ab_test_end_time_for_post( $test_id, $post_id )]]></code>
+      <code><![CDATA[(int) get_ab_test_start_time_for_post( $test_id, $post_id )]]></code>
+    </RedundantCast>
+    <RedundantCastGivenDocblockType>
+      <code><![CDATA[(int) ( $baseline[ $i ] ?? 0 )]]></code>
+    </RedundantCastGivenDocblockType>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[! $experiment->get_id()]]></code>
+      <code><![CDATA[! wp_next_scheduled( 'accelerate_experiments_backfill_cron' )]]></code>
+      <code><![CDATA[! wp_next_scheduled( 'altis_post_ab_test_cron', [ $test_id ] )]]></code>
+      <code><![CDATA[$agg['impressions'] ?? 0]]></code>
+      <code><![CDATA[$experiment->get_id()]]></code>
+      <code><![CDATA[$size]]></code>
+      <code><![CDATA[$size]]></code>
+    </RiskyTruthyFalsyComparison>
+    <TypeDoesNotContainType>
+      <code><![CDATA[! WP_INSTALLING]]></code>
+    </TypeDoesNotContainType>
+  </file>
+  <file src="inc/experiments/rest_api/namespace.php">
+    <InvalidArgument>
+      <code><![CDATA[$where]]></code>
+    </InvalidArgument>
+    <MissingReturnType>
+      <code><![CDATA[register_routes]]></code>
+    </MissingReturnType>
+    <PossiblyNullArgument>
+      <code><![CDATA[$id]]></code>
+    </PossiblyNullArgument>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[$end_time]]></code>
+      <code><![CDATA[$request->get_param( 'order' )]]></code>
+      <code><![CDATA[$request->get_param( 'orderby' )]]></code>
+      <code><![CDATA[$request->get_param( 'page' )]]></code>
+      <code><![CDATA[$request->get_param( 'per_page' )]]></code>
+      <code><![CDATA[$request->get_param( 'search' )]]></code>
+      <code><![CDATA[$request->get_param( 'status' )]]></code>
+      <code><![CDATA[$request->get_param( 'type' )]]></code>
+      <code><![CDATA[$snapshot]]></code>
+      <code><![CDATA[$snapshot]]></code>
+      <code><![CDATA[$snapshot]]></code>
+      <code><![CDATA[$start_time]]></code>
+      <code><![CDATA[empty( $block['innerBlocks'] )]]></code>
+      <code><![CDATA[get_the_post_thumbnail_url( $post_id, 'medium' )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/experiments/titles/namespace.php">
+    <InvalidArrayOffset>
+      <code><![CDATA[[
+				Utils\get_asset_url( 'titles.js' ) => [
+					'wp-plugins',
+					'wp-blocks',
+					'wp-i18n',
+					'wp-editor',
+					'wp-components',
+					'wp-core-data',
+					'wp-edit-post',
+					'moment',
+				],
+			]]]></code>
+    </InvalidArrayOffset>
+    <MissingClosureParamType>
+      <code><![CDATA[$post_id]]></code>
+    </MissingClosureParamType>
+    <MissingReturnType>
+      <code><![CDATA[init]]></code>
+    </MissingReturnType>
+    <RedundantCondition>
+      <code><![CDATA[REST_REQUEST]]></code>
+    </RedundantCondition>
+  </file>
+  <file src="inc/export/class-endpoint.php">
+    <PossiblyInvalidPropertyFetch>
+      <code><![CDATA[$total->total]]></code>
+    </PossiblyInvalidPropertyFetch>
+    <PossiblyNullArgument>
+      <code><![CDATA[$request->get_header( 'accept' )]]></code>
+      <code><![CDATA[$request->get_param( 'date' )]]></code>
+    </PossiblyNullArgument>
+    <PossiblyNullOperand>
+      <code><![CDATA[$chunk_size]]></code>
+      <code><![CDATA[$chunk_size]]></code>
+    </PossiblyNullOperand>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[empty( $request->get_header( 'accept' ) )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/export/cron/namespace.php">
+    <ArgumentTypeCoercion>
+      <code><![CDATA[$level]]></code>
+    </ArgumentTypeCoercion>
+    <PossiblyInvalidPropertyFetch>
+      <code><![CDATA[$next_processed->key]]></code>
+    </PossiblyInvalidPropertyFetch>
+    <RedundantCondition>
+      <code><![CDATA[WP_INSTALLING]]></code>
+    </RedundantCondition>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[! wp_next_scheduled( 'altis.accelerate.export.cron' )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/global-blocks/connections.php">
+    <MissingReturnType>
+      <code><![CDATA[bootstrap]]></code>
+      <code><![CDATA[register_relationship_taxonomy]]></code>
+      <code><![CDATA[usage_column_output]]></code>
+    </MissingReturnType>
+    <PossiblyInvalidArgument>
+      <code><![CDATA[$term]]></code>
+    </PossiblyInvalidArgument>
+    <PossiblyInvalidPropertyFetch>
+      <code><![CDATA[$term->term_id]]></code>
+      <code><![CDATA[$term->term_id]]></code>
+    </PossiblyInvalidPropertyFetch>
+    <PossiblyNullArgument>
+      <code><![CDATA[get_edit_post_link( $post_id )]]></code>
+    </PossiblyNullArgument>
+  </file>
+  <file src="inc/global-blocks/namespace.php">
+    <InvalidPropertyFetch>
+      <code><![CDATA[get_user_by( 'id', $block_post->post_author )->user_nicename]]></code>
+    </InvalidPropertyFetch>
+    <MissingClosureParamType>
+      <code><![CDATA[$item]]></code>
+      <code><![CDATA[$post_id]]></code>
+    </MissingClosureParamType>
+    <MissingReturnType>
+      <code><![CDATA[add_block_admin_bar_menu_items]]></code>
+      <code><![CDATA[admin_menu]]></code>
+      <code><![CDATA[bootstrap]]></code>
+      <code><![CDATA[type_column_output]]></code>
+    </MissingReturnType>
+    <PossiblyFalseArgument>
+      <code><![CDATA[wp_json_encode( (object) $block_event_attributes )]]></code>
+      <code><![CDATA[wp_json_encode( (object) $block_event_metrics )]]></code>
+    </PossiblyFalseArgument>
+    <PossiblyInvalidArgument>
+      <code><![CDATA[$extra_attributes[ $attr ]]]></code>
+    </PossiblyInvalidArgument>
+    <PossiblyNullArgument>
+      <code><![CDATA[$ptype_obj->labels->menu_name]]></code>
+    </PossiblyNullArgument>
+    <PossiblyNullPropertyFetch>
+      <code><![CDATA[$ptype_obj->cap]]></code>
+      <code><![CDATA[$ptype_obj->cap->create_posts]]></code>
+      <code><![CDATA[$ptype_obj->cap->edit_posts]]></code>
+      <code><![CDATA[$ptype_obj->labels]]></code>
+      <code><![CDATA[$ptype_obj->labels->add_new]]></code>
+      <code><![CDATA[$ptype_obj->labels->all_items]]></code>
+      <code><![CDATA[$ptype_obj->labels->menu_name]]></code>
+      <code><![CDATA[$ptype_obj->menu_icon]]></code>
+      <code><![CDATA[$ptype_obj->menu_position]]></code>
+      <code><![CDATA[$ptype_obj->show_in_menu]]></code>
+    </PossiblyNullPropertyFetch>
+    <PropertyTypeCoercion>
+      <code><![CDATA[(object) array_merge( (array) $post_type_object->labels, [
+		'name'                     => _x( 'Synced Patterns', 'post type general name', 'altis' ),
+		'singular_name'            => _x( 'Synced Pattern', 'post type singular name', 'altis' ),
+		'add_new'                  => _x( 'Add New', 'Synced Pattern', 'altis' ),
+		'add_new_item'             => __( 'Add new Synced Pattern', 'altis' ),
+		'new_item'                 => __( 'New Synced Pattern', 'altis' ),
+		'edit_item'                => __( 'Edit Synced Pattern', 'altis' ),
+		'view_item'                => __( 'View Synced Pattern', 'altis' ),
+		'view_items'               => __( 'View Synced Patterns', 'altis' ),
+		'all_items'                => __( 'Synced Patterns', 'altis' ),
+		'search_items'             => __( 'Search Synced Patterns', 'altis' ),
+		'not_found'                => __( 'No Synced Patterns found.', 'altis' ),
+		'not_found_in_trash'       => __( 'No Synced Patterns found in Trash.', 'altis' ),
+		'filter_items_list'        => __( 'Filter Synced Patterns list', 'altis' ),
+		'items_list_navigation'    => __( 'Synced Patterns list navigation', 'altis' ),
+		'items_list'               => __( 'Synced Patterns list', 'altis' ),
+		'item_published'           => __( 'Synced Pattern published.', 'altis' ),
+		'item_published_privately' => __( 'Synced Pattern published privately.', 'altis' ),
+		'item_reverted_to_draft'   => __( 'Synced Pattern reverted to draft.', 'altis' ),
+		'item_scheduled'           => __( 'Synced Pattern scheduled.', 'altis' ),
+		'item_updated'             => __( 'Synced Pattern updated.', 'altis' ),
+		'menu_name'                => __( 'Synced Patterns', 'altis' ),
+		'name_admin_bar'           => __( 'Synced Pattern', 'altis' ),
+	] )]]></code>
+    </PropertyTypeCoercion>
+    <RedundantCastGivenDocblockType>
+      <code><![CDATA[(array) $tax->object_type]]></code>
+      <code><![CDATA[(int) $block_post->ID]]></code>
+      <code><![CDATA[(string) $block_post->post_author]]></code>
+    </RedundantCastGivenDocblockType>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[$align]]></code>
+      <code><![CDATA[empty( $assets['style'] )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/global-blocks/rest-api/namespace.php">
+    <MissingClosureParamType>
+      <code><![CDATA[$goal]]></code>
+      <code><![CDATA[$post]]></code>
+      <code><![CDATA[$post]]></code>
+      <code><![CDATA[$post]]></code>
+      <code><![CDATA[$post]]></code>
+      <code><![CDATA[$type]]></code>
+    </MissingClosureParamType>
+    <MissingReturnType>
+      <code><![CDATA[bootstrap]]></code>
+    </MissingReturnType>
+  </file>
+  <file src="inc/global-blocks/rest-api/relationships/class-rest-endpoint.php">
+    <ArgumentTypeCoercion>
+      <code><![CDATA[$this->namespace]]></code>
+      <code><![CDATA[$this->rest_base]]></code>
+    </ArgumentTypeCoercion>
+    <MissingReturnType>
+      <code><![CDATA[register_routes]]></code>
+    </MissingReturnType>
+    <PossiblyNullOperand>
+      <code><![CDATA[$page]]></code>
+    </PossiblyNullOperand>
+    <RedundantCastGivenDocblockType>
+      <code><![CDATA[(int) $total_posts]]></code>
+    </RedundantCastGivenDocblockType>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[empty( $block_id )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/global-blocks/rest-api/search/class-rest-endpoint.php">
+    <ArgumentTypeCoercion>
+      <code><![CDATA[$this->namespace]]></code>
+      <code><![CDATA[$this->rest_base]]></code>
+    </ArgumentTypeCoercion>
+    <MissingClosureReturnType>
+      <code><![CDATA[function( $block ) {]]></code>
+    </MissingClosureReturnType>
+    <MissingReturnType>
+      <code><![CDATA[register_routes]]></code>
+    </MissingReturnType>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[empty( $search_id )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/global-blocks/variant/namespace.php">
+    <MissingReturnType>
+      <code><![CDATA[bootstrap]]></code>
+    </MissingReturnType>
+    <PossiblyNullArgument>
+      <code><![CDATA[$inner_content]]></code>
+      <code><![CDATA[$inner_content]]></code>
+    </PossiblyNullArgument>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[$fallback]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/integrations/acf/namespace.php">
+    <RedundantCastGivenDocblockType>
+      <code><![CDATA[(bool) acf_is_pro()]]></code>
+    </RedundantCastGivenDocblockType>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[! $version]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/namespace.php">
+    <InvalidArgument>
+      <code><![CDATA[$request_args]]></code>
+    </InvalidArgument>
+    <MissingClosureParamType>
+      <code><![CDATA[$destinations]]></code>
+    </MissingClosureParamType>
+    <MissingClosureReturnType>
+      <code><![CDATA[function ( $destinations ) {]]></code>
+    </MissingClosureReturnType>
+    <MissingFile>
+      <code><![CDATA[require_once WP_PLUGIN_DIR . '/asset-loader/asset-loader.php']]></code>
+      <code><![CDATA[require_once \Altis\ROOT_DIR . '/vendor/humanmade/asset-loader/asset-loader.php']]></code>
+    </MissingFile>
+    <RedundantCondition>
+      <code><![CDATA[WP_INSTALLING]]></code>
+    </RedundantCondition>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[! $access_token]]></code>
+      <code><![CDATA[! $config]]></code>
+      <code><![CDATA[empty( $config )]]></code>
+      <code><![CDATA[getenv( 'PLUGIN_CONFIG' )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/telemetry/namespace.php">
+    <DeprecatedFunction>
+      <code><![CDATA[is_user_opted_in( $current_user )]]></code>
+    </DeprecatedFunction>
+    <PossiblyNullArgument>
+      <code><![CDATA[$did_opt_in]]></code>
+      <code><![CDATA[$host]]></code>
+      <code><![CDATA[$host]]></code>
+      <code><![CDATA[$post]]></code>
+      <code><![CDATA[$site_details['traits']]]></code>
+      <code><![CDATA[$site_details['traits']]]></code>
+    </PossiblyNullArgument>
+    <PossiblyNullPropertyFetch>
+      <code><![CDATA[$post->post_type]]></code>
+    </PossiblyNullPropertyFetch>
+    <PossiblyUndefinedArrayOffset>
+      <code><![CDATA[$site['traits']]]></code>
+      <code><![CDATA[$site_details['traits']]]></code>
+      <code><![CDATA[$site_details['traits']]]></code>
+      <code><![CDATA[$site_details['traits']]]></code>
+    </PossiblyUndefinedArrayOffset>
+    <RedundantCondition>
+      <code><![CDATA[DOING_AUTOSAVE]]></code>
+      <code><![CDATA[WP_IMPORTING]]></code>
+    </RedundantCondition>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[! $host]]></code>
+      <code><![CDATA[$local_id]]></code>
+      <code><![CDATA[empty( $parsed['path'] )]]></code>
+      <code><![CDATA[empty( Accelerate\get_accelerate_dashboard_access_token() )]]></code>
+      <code><![CDATA[getenv( 'CI' )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/traffic-generator/class-cli-command.php">
+    <InvalidArgument>
+      <code><![CDATA[[
+			'body' => $body,
+			'headers' => [
+				'Content-Type' => 'application/json',
+			],
+			// phpcs:ignore WordPressVIPMinimum.Performance.RemoteRequestTimeout.timeout_timeout -- CLI dev tool.
+			'timeout' => 30,
+		]]]></code>
+    </InvalidArgument>
+    <MissingParamType>
+      <code><![CDATA[$args]]></code>
+      <code><![CDATA[$assoc_args]]></code>
+    </MissingParamType>
+    <MissingReturnType>
+      <code><![CDATA[posts]]></code>
+    </MissingReturnType>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[! $config]]></code>
+      <code><![CDATA[! $end_time]]></code>
+      <code><![CDATA[! $start_time]]></code>
+      <code><![CDATA[$user_id]]></code>
+      <code><![CDATA[$user_uuid]]></code>
+      <code><![CDATA[empty( $posts )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+  <file src="inc/traffic-generator/namespace.php">
+    <MissingReturnType>
+      <code><![CDATA[bootstrap]]></code>
+    </MissingReturnType>
+  </file>
+  <file src="inc/utils/namespace.php">
+    <InvalidReturnStatement>
+      <code><![CDATA[$since_epoch * 1000]]></code>
+    </InvalidReturnStatement>
+    <InvalidReturnType>
+      <code><![CDATA[integer|null]]></code>
+    </InvalidReturnType>
+    <PossiblyFalseArgument>
+      <code><![CDATA[$manifest_contents]]></code>
+      <code><![CDATA[json_encode( $value )]]></code>
+      <code><![CDATA[wp_json_encode( $sql )]]></code>
+    </PossiblyFalseArgument>
+    <PossiblyUndefinedArrayOffset>
+      <code><![CDATA[$param_str]]></code>
+      <code><![CDATA[$subtype]]></code>
+      <code><![CDATA[$value]]></code>
+    </PossiblyUndefinedArrayOffset>
+    <RiskyTruthyFalsyComparison>
+      <code><![CDATA[! $since_epoch]]></code>
+      <code><![CDATA[$css_path]]></code>
+      <code><![CDATA[$manifest]]></code>
+      <code><![CDATA[$runtime_chunk]]></code>
+      <code><![CDATA[empty( $body )]]></code>
+      <code><![CDATA[empty( $manifest )]]></code>
+      <code><![CDATA[empty( $manifest )]]></code>
+      <code><![CDATA[empty( $manifest )]]></code>
+    </RiskyTruthyFalsyComparison>
+  </file>
+</files>

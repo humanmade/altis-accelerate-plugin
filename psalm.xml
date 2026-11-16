@@ -1,0 +1,64 @@
+<?xml version="1.0"?>
+<psalm
+    errorLevel="1"
+    phpVersion="8.2"
+    findUnusedCode="false"
+    strictBinaryOperands="false"
+    allConstantsGlobal="true"
+    findUnusedBaselineEntry="true"
+    errorBaseline="psalm-baseline.xml"
+    resolveFromConfigFile="true"
+    autoloader="tests/phpstan/bootstrap.php"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns="https://getpsalm.org/schema/config"
+    xsi:schemaLocation="https://getpsalm.org/schema/config vendor/vimeo/psalm/config.xsd"
+>
+    <projectFiles>
+        <file name="plugin.php" />
+        <directory name="inc" />
+        <ignoreFiles>
+            <directory name="vendor" />
+            <directory name="lib" />
+            <directory name="plugins" />
+        </ignoreFiles>
+    </projectFiles>
+
+    <stubs>
+        <file name="vendor/php-stubs/wordpress-stubs/wordpress-stubs.php" />
+        <file name="vendor/php-stubs/wordpress-globals/wordpress-globals.php" />
+        <file name="vendor/php-stubs/acf-pro-stubs/acf-pro-stubs.php" />
+        <file name="tests/phpstan/wp-cli.stub" />
+        <file name="tests/phpstan/foundry.stub" />
+    </stubs>
+
+    <issueHandlers>
+        <!-- Foundry's Table trait documents a WP_Error return without importing the class. -->
+        <UndefinedDocblockClass>
+            <errorLevel type="suppress">
+                <referencedClass name="Foundry\Database\WP_Error" />
+            </errorLevel>
+        </UndefinedDocblockClass>
+        <!-- #[Override] needs PHP 8.3, and the plugin supports 8.2. -->
+        <MissingOverrideAttribute errorLevel="suppress" />
+        <!-- Plugin classes stay open so sites can extend them. -->
+        <ClassMustBeFinal errorLevel="suppress" />
+        <!-- WordPress returns untyped values from options, meta, filters and $wpdb. -->
+        <MixedArgument errorLevel="suppress" />
+        <MixedArgumentTypeCoercion errorLevel="suppress" />
+        <MixedArrayAccess errorLevel="suppress" />
+        <MixedArrayAssignment errorLevel="suppress" />
+        <MixedArrayOffset errorLevel="suppress" />
+        <MixedArrayTypeCoercion errorLevel="suppress" />
+        <MixedAssignment errorLevel="suppress" />
+        <MixedClone errorLevel="suppress" />
+        <MixedFunctionCall errorLevel="suppress" />
+        <MixedMethodCall errorLevel="suppress" />
+        <MixedOperand errorLevel="suppress" />
+        <MixedPropertyAssignment errorLevel="suppress" />
+        <MixedPropertyFetch errorLevel="suppress" />
+        <MixedPropertyTypeCoercion errorLevel="suppress" />
+        <MixedReturnStatement errorLevel="suppress" />
+        <MixedReturnTypeCoercion errorLevel="suppress" />
+        <MixedStringOffsetAssignment errorLevel="suppress" />
+    </issueHandlers>
+</psalm>
