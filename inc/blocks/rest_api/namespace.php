@@ -135,7 +135,7 @@ function get_variants_data_schema() : array {
 /**
  * Validate Experience Block ID.
  *
- * @param int $param The Experience Block ID.
+ * @param mixed $param The Experience Block ID.
  * @return bool
  */
 function validate_id( $param ) : bool {
@@ -146,10 +146,10 @@ function validate_id( $param ) : bool {
  * Sanitize Experience Block ID.
  *
  * @param int $param The Experience Block ID.
- * @return int
+ * @return string
  */
 function sanitize_id( $param ) : string {
-	return absint( $param );
+	return (string) absint( $param );
 }
 
 /**
@@ -172,7 +172,7 @@ function handle_views_request( WP_REST_Request $request ) : WP_REST_Response {
 	$block_id = $request->get_param( 'id' );
 	$post_id = $request->get_param( 'post_id' ) ?? null;
 	$start = $request->get_param( 'start' );
-	$end = $request->get_param( 'end' ) ?: date( 'Y-m-d\TH:i:s+00:00' );
+	$end = $request->get_param( 'end' ) ?: gmdate( 'Y-m-d\TH:i:s+00:00' );
 	$views = Blocks\get_views( $block_id, [
 		'post_id' => $post_id,
 		'start' => $start,
