@@ -2,8 +2,6 @@
 /**
  * Broadcast Block Server Side.
  *
- * @phpcs:disable HM.Files.NamespaceDirectoryName.NameMismatch
- * @phpcs:disable HM.Files.FunctionFileName.WrongFile
  *
  * @package aws-analytics
  */
@@ -75,7 +73,9 @@ function enqueue_assets() {
  * @return string The final rendered block markup, as an HTML string.
  */
 function render_block( array $attributes, ?string $inner_content = '' ) : string {
-	$client_id = $attributes['clientId'] ?? null;
+	// Client IDs are block editor UUIDs. Anything else is dropped so the value
+	// is safe in an HTML attribute and in the front end's CSS selector.
+	$client_id = preg_replace( '/[^A-Za-z0-9_-]/', '', (string) ( $attributes['clientId'] ?? '' ) );
 	$broadcast_id = $attributes['broadcast'] ?? null;
 	$class_name = $attributes['className'] ?? '';
 	$align = $attributes['align'] ?? 'none';
@@ -106,14 +106,18 @@ function render_block( array $attributes, ?string $inner_content = '' ) : string
 		'posts_per_page' => min( 20, count( $block_ids ) ),
 		'no_found_rows' => true,
 	] );
-	$nested_blocks = array_map( function( WP_Post $block ) use ( $client_id ) : string {
+	$nested_blocks = array_map( function ( WP_Post|int $block ) use ( $client_id ) : string {
+		if ( ! $block instanceof WP_Post ) {
+			return '';
+		}
+
 		$content = $block->post_type === 'wp_block'
 			? sprintf( '<!-- wp:block {"ref":%1$d} /-->', $block->ID )
 			: $block->post_content;
 		return sprintf(
 			'<template data-id="%1$d" data-parent-id="%2$s">%3$s</template>',
 			$block->ID,
-			$client_id,
+			esc_attr( $client_id ),
 			$content
 		);
 	}, $blocks->posts );
@@ -135,21 +139,21 @@ function render_block( array $attributes, ?string $inner_content = '' ) : string
 
 		return sprintf(
 			'%s
-			<div class="altis-xb-preview altis-xb-preview--broadcast %s" data-client-id="%s" data-post-id="%s">
+			<div class="altis-xb-preview altis-xb-preview--broadcast %s" data-client-id="%s" data-post-id="%d">
 				<div class="altis-xb-preview__tabs"></div>
 				<div class="altis-xb-preview__content"></div>
 			</div>',
 			$inner_content,
-			$class_name,
-			$client_id,
+			esc_attr( $class_name ),
+			esc_attr( $client_id ),
 			$broadcast_id
 		);
 	}
 
 	return sprintf(
 		'%4$s<broadcast-block class="%1$s" client-id="%2$s" broadcast-id="%3$d"></broadcast-block>',
-		$class_name,
-		$client_id,
+		esc_attr( $class_name ),
+		esc_attr( $client_id ),
 		$broadcast_id,
 		$inner_content
 	);
