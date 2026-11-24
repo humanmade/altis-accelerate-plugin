@@ -66,7 +66,7 @@ class Endpoint {
 	 *
 	 * @param WP_REST_Request $request Full details about the request.
 	 *
-	 * @return WP_REST_Response|WP_Error Response object.
+	 * @return WP_Error Error response; successful requests stream output and exit.
 	 */
 	public function get_items( WP_REST_Request $request ) {
 		$dates = $this->get_date_query_arguments( $request->get_param( 'date' ) );
@@ -146,11 +146,12 @@ class Endpoint {
 			);
 
 			if ( is_wp_error( $results ) ) {
+				// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Error log message, not HTML output.
 				trigger_error( 'Analytics export error: ' . $results->get_error_message(), E_USER_WARNING );
 				continue;
 			}
 
-			if ( ! is_string( $results ) || empty( $results ) ) {
+			if ( empty( $results ) ) {
 				break;
 			}
 
@@ -162,7 +163,7 @@ class Endpoint {
 				}
 			}
 
-			// phpcs:ignore HM.Security.EscapeOutput.OutputNotEscaped -- raw data from ClickHouse.
+			// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Raw CSV/JSON export data streamed as a download, not HTML.
 			echo $results;
 			flush();
 		}
@@ -181,7 +182,7 @@ class Endpoint {
 	 *
 	 * @param string $date Date in YYYY-MM-DD format.
 	 *
-	 * @return int[]|WP_Error Array of datetime values in milliseconds, with a `start` and `end` key.
+	 * @return array{ start: string, end: string }|WP_Error Date boundaries or an error.
 	 */
 	private function get_date_query_arguments( string $date ) {
 		try {

@@ -8,6 +8,8 @@
 namespace Altis\Accelerate\Audiences\REST_API;
 
 use WP_Error;
+use WP_Post;
+use WP_REST_Request;
 use WP_REST_Posts_Controller;
 
 /**
