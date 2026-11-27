@@ -1,0 +1,55 @@
+includes:
+    - vendor/szepeviktor/phpstan-wordpress/extension.neon
+    - phpstan-baseline.neon
+
+parameters:
+    level: 8
+    treatPhpDocTypesAsCertain: false
+    phpVersion:
+        min: 80200
+        max: 80499
+    paths:
+        - plugin.php
+        - inc
+    scanDirectories:
+        - lib
+    scanFiles:
+        - plugins/asset-loader/inc/namespace.php
+        - vendor/php-stubs/acf-pro-stubs/acf-pro-stubs.php
+        - tests/phpstan/wp-cli.stub
+    bootstrapFiles:
+        - tests/phpstan/bootstrap.php
+    stubFiles:
+        - vendor/php-stubs/wordpress-stubs/wordpress-stubs.php
+        - tests/phpstan/foundry.stub
+    ignoreErrors:
+        # Altis provides this dependency under its root vendor directory, which is absent in the standalone plugin checkout.
+        -
+            identifier: requireOnce.fileNotFound
+            message: '#^Path in require_once\(\) "/vendor/humanmade/asset-loader/asset-loader\.php" is not a file or it does not exist\.$#'
+            path: inc/namespace.php
+            count: 1
+        # Not a bug: direct callers use the returned bool, and WordPress discards it when the callbacks run as actions.
+        -
+            identifier: return.void
+            message: '#^Action callback returns bool but should not return anything\.$#'
+            path: inc/global-blocks/connections.php
+            count: 3
+        # This guard runs while WordPress may still be installing and deliberately reads the bootstrap constant directly.
+        -
+            identifier: phpstanWP.wpConstant.fetch
+            message: '#^Found usage of constant WP_INSTALLING\. Use wp_installing\(\) instead\.$#'
+            path: inc/namespace.php
+            count: 1
+        # Experiment scheduling deliberately reads the bootstrap constant directly.
+        -
+            identifier: phpstanWP.wpConstant.fetch
+            message: '#^Found usage of constant WP_INSTALLING\. Use wp_installing\(\) instead\.$#'
+            path: inc/experiments/namespace.php
+            count: 1
+        # Export bootstrap deliberately reads the bootstrap constant directly.
+        -
+            identifier: phpstanWP.wpConstant.fetch
+            message: '#^Found usage of constant WP_INSTALLING\. Use wp_installing\(\) instead\.$#'
+            path: inc/export/cron/namespace.php
+            count: 1
