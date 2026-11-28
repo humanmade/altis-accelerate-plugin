@@ -1,20 +1,22 @@
-import React, { useEffect } from 'react';
-
-import { InnerBlocks } from '@wordpress/block-editor';
+import { useBlockProps, useInnerBlocksProps, Warning } from '@wordpress/block-editor';
+import { createBlock, cloneBlock } from '@wordpress/blocks';
 import {
 	Button,
+	Placeholder,
 } from '@wordpress/components';
-import { createBlock, cloneBlock } from '@wordpress/blocks';
-import { compose } from '@wordpress/compose';
-import { withSelect, withDispatch } from '@wordpress/data';
+import { compose, useInstanceId } from '@wordpress/compose';
+import { select, useSelect, withSelect, withDispatch } from '@wordpress/data';
+import { createInterpolateElement, useEffect } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';
 
-import { CloneVariantIcon } from '../../utils/icons';
+import { AccelerateBlockIcon } from '../../utils/icons';
+
+import Title from './components/Title';
+import { mapSelectToProps } from './map-select-to-props';
+import { getVariantRun, keepVariant, noticeKeptVariant } from './unwrap';
 
 // TODO re-add variant validation.
 // import VariantValidation from './components/Validation';
-
-const { AudiencePicker } = window.Altis.Analytics.components;
 
 /**
  * Personalized content variant edit mode component.
@@ -25,117 +27,159 @@ const { AudiencePicker } = window.Altis.Analytics.components;
 const Edit = ( {
 	hasChildBlocks,
 	isChildSelected,
+	isGlobalBlockPost,
+	isPreviewMode,
 	isSelected,
 	isVisible,
-	parentPost,
 	selectedVariant,
-	variants,
-	onAddVariant,
-	onCloneVariant,
+	selectedVariantBlockIndex,
+	variantIndex,
+	variantIndexes,
 	onSelect,
 	onSelectVariant,
 } ) => {
 	// Select the block parent if a variant is directly selected.
 	useEffect( () => {
-		if ( isSelected ) {
+		if ( ! isPreviewMode && isSelected ) {
 			onSelect();
 		}
-	}, [ isSelected, onSelect ] );
+	}, [ isPreviewMode, isSelected, onSelect ] );
 
 	// Ensure a variant is always visible.
 	useEffect( () => {
-		if ( selectedVariant >= variants.length ) {
-			onSelectVariant( 0 );
+		if ( isPreviewMode ) {
+			return;
 		}
-	}, [ selectedVariant, variants.length, onSelectVariant ] );
+		if ( variantIndexes.indexOf( selectedVariantBlockIndex ) < 0 || selectedVariantBlockIndex < 0 ) {
+			onSelectVariant( variantIndexes[0] || 0 );
+		}
+	}, [ isPreviewMode, selectedVariantBlockIndex, variantIndexes, onSelectVariant ] );
+
+	// If a child block is selected in some other way e.g. the outline view, show parent variant.
+	useEffect( () => {
+		if ( ! isPreviewMode && ! isVisible && isChildSelected && selectedVariantBlockIndex !== variantIndex ) {
+			onSelectVariant( variantIndex );
+		}
+	}, [ isPreviewMode, isChildSelected, isVisible, variantIndex, selectedVariantBlockIndex, onSelectVariant ] );
 
 	const props = {};
-	if ( ! hasChildBlocks || isChildSelected ) {
-		/**
-		 * If we don't have any child blocks, show standard block appender paragraph.
-		 *
-		 * @returns {InnerBlocks.DefaultBlockAppender} Block appender component.
-		 */
-		props.renderAppender = () => <InnerBlocks.DefaultBlockAppender />;
-	}
+
+	const blockProps = useBlockProps( {
+		className: 'accelerate-block-variant',
+	} );
+
+	const { children, ...innerBlocksProps } = useInnerBlocksProps( {
+		...blockProps,
+		...props,
+	} );
 
 	return (
-		<div key="blocks" className="altis-gb-variant" style={ { display: isVisible ? 'block' : 'none' } }>
-			<InnerBlocks { ...props } />
-			<div key="options" className="wp-block altis-gb-variant-options">
-				{ parentPost?.blockType === 'personalization' && (
-					<>
-						<AudiencePicker
-							audience={ null }
-							buttonLabel={ __( 'Clone variant', 'altis' ) }
-							icon={ CloneVariantIcon }
-							onSelect={ audience => onCloneVariant( { audience } ) }
-						/>
-						<AudiencePicker
-							audience={ null }
-							buttonLabel={ __( 'Add blank audience', 'altis' ) }
-							onSelect={ audience => onAddVariant( { audience } ) }
-						/>
-					</>
-				) }
-				{ parentPost?.blockType !== 'personalization' && (
-					<>
-						<Button
-							icon={ CloneVariantIcon }
-							isSecondary
-							onClick={ onCloneVariant }
-						>
-							{ __( 'Clone variant', 'altis' ) }
-						</Button>
-						<Button
-							icon="plus-alt"
-							isSecondary
-							onClick={ onAddVariant }
-						>
-							{ __( 'Add blank variant', 'altis' ) }
-						</Button>
-					</>
-				) }
-			</div>
+		// marginTop: 0 fixes gap issue when hidden variants affect block-gap (#456)
+		<div { ...innerBlocksProps } style={ {
+			display: isVisible ? 'block' : 'none',
+			marginTop: 0,
+		} }>
+			{ ! isGlobalBlockPost && ! hasChildBlocks && (
+				<Placeholder
+					icon={ AccelerateBlockIcon }
+					label={ __( 'Empty variant', 'altis' ) }
+				/>
+			) }
+			{ children }
 		</div>
 	);
 };
 
-export default compose(
-	withSelect( ( select, ownProps ) => {
-		const { clientId } = ownProps;
-		const { getBlockOrder, getBlocks, getSelectedBlock, getBlock, getBlockRootClientId, getBlockIndex } = select( 'core/block-editor' );
-		const { getEditedEntityRecord } = select( 'core' );
-		const { getCurrentPost } = select( 'core/editor' );
-		const post = getCurrentPost();
-		const parentClientId = getBlockRootClientId( clientId );
-		const parentBlock = parentClientId ? getBlock( parentClientId ) : null;
-		const blockId = post && post.type === 'wp_block' ? post.id : parentBlock.attributes.ref;
-		const variants = getBlocks( parentClientId );
-		const index = getBlockIndex( clientId );
-		const parentPost = getEditedEntityRecord( 'postType', 'wp_block', blockId );
-		const selectedVariant = select( 'core/preferences' ).get( 'altis/global-blocks', `${ blockId }:variant` ) || 0;
+/**
+ * Edit mode for a variant that sits outside its pattern.
+ *
+ * Shows the variant's name and content, with a button to keep it in place of
+ * its group. Nothing changes until someone clicks, so it works the same for a
+ * pattern detached just now and for posts that were detached before.
+ *
+ * @param {React.ComponentProps} props The component props.
+ * @returns {React.ReactNode} The variant's content under a warning.
+ */
+const OrphanEdit = ( { attributes, clientId, hasChildBlocks } ) => {
+	// Not `accelerate-block-variant`: its styles hide the paragraphs after it,
+	// which here are the post's own content.
+	const blockProps = useBlockProps( {
+		className: 'accelerate-block-variant-orphan',
+	} );
+	const { children, ...innerBlocksProps } = useInnerBlocksProps( blockProps );
+	const titleId = useInstanceId( OrphanEdit, 'altis-orphan-variant-title' );
 
-		let block = getSelectedBlock();
-		while ( block && block.name !== 'altis/variant' ) {
-			block = getBlock( getBlockRootClientId( block.clientId ) );
-		}
-
+	// Only the adjacent variants came from the same pattern. Variants don't
+	// store the pattern type, but only personalization uses audiences, and the
+	// editor names its fallback "Fallback".
+	const { index, isPersonalization } = useSelect( registrySelect => {
+		const blockEditor = registrySelect( 'core/block-editor' );
+		const run = getVariantRun( blockEditor, clientId );
 		return {
-			blocks: getBlocks( clientId ),
-			hasChildBlocks: getBlockOrder( clientId ).length > 0,
-			index,
-			isChildSelected: block && block.name === 'altis/variant' && block.clientId === clientId,
-			isVisible: selectedVariant === index,
-			parentClientId,
-			parentPost,
-			selectedVariant,
-			variants,
+			index: run.indexOf( clientId ),
+			isPersonalization: run.some( id => {
+				const variant = blockEditor.getBlockAttributes( id );
+				return !! variant?.audience || ( !! variant?.fallback && variant.title === __( 'Fallback', 'altis' ) );
+			} ),
 		};
-	} ),
+	}, [ clientId ] );
+
+	const title = (
+		<Title
+			index={ index }
+			placeholder={ __( 'No audience', 'altis' ) }
+			type={ isPersonalization ? 'personalization' : 'abtest' }
+			variant={ attributes }
+		/>
+	);
+
+	return (
+		// Variants are full width, which their pattern normally constrains.
+		<div { ...innerBlocksProps } style={ {
+			maxWidth: 'var(--wp--style--global--content-size)',
+			marginInline: 'auto',
+			padding: '0 1em 1em',
+			border: '1px dashed',
+		} }>
+			<Warning
+				actions={ [
+					<Button
+						key="keep"
+						aria-describedby={ titleId }
+						variant="primary"
+						onClick={ () => noticeKeptVariant( keepVariant( getVariantRun( select( 'core/block-editor' ), clientId ), clientId ) ) }
+					>
+						{ __( 'Keep this variant', 'altis' ) }
+					</Button>,
+				] }
+			>
+				<strong id={ titleId }>
+					{ hasChildBlocks
+						? title
+						/* translators: <title /> is the variant name. */
+						: createInterpolateElement( __( '<title /> (empty)', 'altis' ), { title } ) }
+				</strong>
+				<br />
+				{ __( 'This variant is outside its A/B test or personalization block, so visitors won\'t see it. Keep it to replace the other variants with its content.', 'altis' ) }
+			</Warning>
+			{ children }
+		</div>
+	);
+};
+
+/**
+ * Pick the edit mode for a variant.
+ *
+ * @param {React.ComponentProps} props The component props.
+ * @returns {React.ReactNode} The variant edit mode component.
+ */
+const VariantEdit = props => ( props.isOrphan ? <OrphanEdit { ...props } /> : <Edit { ...props } /> );
+
+export default compose(
+	withSelect( mapSelectToProps ),
 	withDispatch( ( dispatch, ownProps, registry ) => {
 		const { clientId, variants, parentPost } = ownProps;
-		const { getBlockRootClientId, getBlock, getBlockIndex } = registry.select( 'core/block-editor' );
+		const { getBlockRootClientId, getBlock, getBlockIndex, getBlockOrder } = registry.select( 'core/block-editor' );
 		const { selectBlock, insertBlock, removeBlock } = dispatch( 'core/block-editor' );
 		const { set: setPreference } = dispatch( 'core/preferences' );
 
@@ -145,11 +189,22 @@ export default compose(
 
 		return {
 			/**
-			 * Function to select the first block in the variant.
+			 * Move selection off the variant wrapper.
 			 *
-			 * @returns {object} Redux action object.
+			 * Inside a post this selects the synced pattern block. In the pattern
+			 * editor, where variants are top level, it selects the variant's last
+			 * block without moving focus, so the inserter adds blocks inside it.
 			 */
-			onSelect: () => selectBlock( rootClientId ),
+			onSelect: () => {
+				if ( rootClientId ) {
+					selectBlock( rootClientId );
+					return;
+				}
+				const innerClientIds = getBlockOrder( clientId );
+				if ( innerClientIds.length ) {
+					selectBlock( innerClientIds[ innerClientIds.length - 1 ], null );
+				}
+			},
 			onAddVariant: ( attributes = {} ) => {
 				const newVariant = createBlock( 'altis/variant', attributes );
 				insertBlock( newVariant, variants.length, rootClientId || '' );
@@ -173,4 +228,4 @@ export default compose(
 			},
 		};
 	} )
-)( Edit );
+)( VariantEdit );

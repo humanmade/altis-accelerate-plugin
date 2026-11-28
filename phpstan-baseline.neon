@@ -1,0 +1,2905 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Recovery\\capture_receipt\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/ab-test-recovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Recovery\\delete_created_experiment\(\) has parameter \$receipt with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/ab-test-recovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Recovery\\get_receipt\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/ab-test-recovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Recovery\\mark_created\(\) has parameter \$receipt with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/ab-test-recovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Recovery\\mark_created\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/ab-test-recovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Recovery\\mark_restored\(\) has parameter \$receipt with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/ab-test-recovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Recovery\\restore_meta\(\) has parameter \$receipt with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/ab-test-recovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Recovery\\restore_receipt\(\) has parameter \$receipt with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/ab-test-recovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Recovery\\store_receipt\(\) has parameter \$receipt with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/ab-test-recovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Attribution\\execute_get_attribution_comparison\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/attribution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Attribution\\execute_get_attribution_comparison\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/attribution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Attribution\\execute_get_landing_pages\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/attribution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Attribution\\execute_get_landing_pages\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/attribution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Attribution\\execute_get_source_breakdown\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/attribution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Attribution\\execute_get_source_breakdown\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/attribution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Attribution\\execute_get_utm_performance\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/attribution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Attribution\\execute_get_utm_performance\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/attribution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Author\\execute_get_author_content\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/author.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Author\\execute_get_author_content\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/author.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Author\\execute_get_author_performance\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/author.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Author\\execute_get_author_performance\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/author.php
+
+		-
+			message: '#^Parameter \#1 \$datetime of function strtotime expects string, int\|string\|false given\.$#'
+			identifier: argument.type
+			count: 2
+			path: inc/abilities/author.php
+
+		-
+			message: '#^Argument of an invalid type array\<int\|WP_Post\>\|null supplied for foreach, only iterables are supported\.$#'
+			identifier: foreach.nonIterable
+			count: 1
+			path: inc/abilities/content.php
+
+		-
+			message: '#^Cannot access property \$ID on int\|WP_Post\.$#'
+			identifier: property.nonObject
+			count: 4
+			path: inc/abilities/content.php
+
+		-
+			message: '#^Cannot access property \$post_mime_type on int\|WP_Post\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/abilities/content.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Content\\execute_get_content\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/content.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Content\\execute_get_content\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/content.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Content\\execute_get_media\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/content.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Content\\execute_get_media\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/content.php
+
+		-
+			message: '#^Argument of an invalid type array\<int\|WP_Post\>\|null supplied for foreach, only iterables are supported\.$#'
+			identifier: foreach.nonIterable
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Cannot access property \$ID on int\|WP_Post\.$#'
+			identifier: property.nonObject
+			count: 4
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Cannot access property \$post_content on int\|WP_Post\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Cannot access property \$post_date_gmt on int\|WP_Post\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Cannot access property \$post_title on int\|WP_Post\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_get_audience_fields\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_get_audience_fields\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_get_audience_segments\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_get_audience_segments\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_get_content_diff\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_get_content_diff\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_get_performance_summary\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_get_performance_summary\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_get_post_performance\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_get_post_performance\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_get_site_context\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_get_site_context\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_get_taxonomy_performance\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_get_taxonomy_performance\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_get_top_content\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_get_top_content\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_get_traffic_breakdown\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_get_traffic_breakdown\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_list_active_experiments\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_list_active_experiments\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_list_experiments\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Discovery\\execute_list_experiments\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Parameter \#2 \$data of function hash expects string, string\|false given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/abilities/discovery.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Engagement\\execute_get_engagement_metrics\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/engagement.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Engagement\\execute_get_engagement_metrics\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/engagement.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_add_variant\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_add_variant\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_broadcast_content\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_broadcast_content\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_create_ab_test\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_create_ab_test\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_create_audience\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_create_audience\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_create_personalization_rule\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_create_personalization_rule\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_get_experiment_results\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_get_experiment_results\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_get_variants\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_get_variants\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_remove_variant\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_remove_variant\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_restore_ab_test\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_restore_ab_test\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_set_block_goal\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_set_block_goal\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_set_traffic_percentage\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_set_traffic_percentage\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_stop_experiment\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_stop_experiment\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_update_audience\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_update_audience\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_update_variant\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\execute_update_variant\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\generate_experiment_recommendation\(\) has parameter \$variants with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\generate_experiment_recommendation\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Execution\\validate_acf_content_markups\(\) has parameter \$contents with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Parameter \#1 \$post of function Altis\\Accelerate\\GlobalBlocks\\save_variants expects WP_Post, WP_Post\|null given\.$#'
+			identifier: argument.type
+			count: 2
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Parameter \#1 \$string of function strlen expects string, string\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Parameter \#1 \$string of function substr expects string, string\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/abilities/execution.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\block_matches_selector\(\) has parameter \$block with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/fuzzy-selector.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\block_matches_selector\(\) has parameter \$selector with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/fuzzy-selector.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\count_matching_blocks\(\) has parameter \$selector with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/fuzzy-selector.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\find_blocks_by_type\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/fuzzy-selector.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\flatten_blocks\(\) has parameter \$blocks with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/fuzzy-selector.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\flatten_blocks\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/fuzzy-selector.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\get_fuzzy_selector_schema\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/fuzzy-selector.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\resolve_fuzzy_selector\(\) has parameter \$selector with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/fuzzy-selector.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\resolve_fuzzy_selector\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/fuzzy-selector.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Helpers\\calculate_velocity\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/helpers.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Helpers\\get_audience_rules_schema\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/helpers.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Helpers\\get_comparison_period\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/helpers.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Helpers\\get_date_range_with_preset_schema\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/helpers.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Helpers\\get_preset_durations\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/helpers.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Helpers\\parse_date_range_with_preset\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/helpers.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Helpers\\parse_date_range_with_preset\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/helpers.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Helpers\\resolve_preset_to_dates\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/helpers.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Integration\\execute_export_events\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/integration.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Integration\\execute_export_events\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/integration.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Integration\\execute_get_export_status\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/integration.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Integration\\execute_get_export_status\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/integration.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\get_date_range_schema\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\parse_date_range\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\parse_date_range\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/namespace.php
+
+		-
+			message: '#^Argument of an invalid type array\<int\|WP_Post\>\|null supplied for foreach, only iterables are supported\.$#'
+			identifier: foreach.nonIterable
+			count: 1
+			path: inc/abilities/query.php
+
+		-
+			message: '#^Cannot access property \$ID on int\|WP_Post\.$#'
+			identifier: property.nonObject
+			count: 2
+			path: inc/abilities/query.php
+
+		-
+			message: '#^Cannot access property \$post_content on int\|WP_Post\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/abilities/query.php
+
+		-
+			message: '#^Cannot access property \$post_excerpt on int\|WP_Post\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/abilities/query.php
+
+		-
+			message: '#^Cannot access property \$post_title on int\|WP_Post\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/abilities/query.php
+
+		-
+			message: '#^Cannot access property \$post_type on int\|WP_Post\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/abilities/query.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Query\\execute_aggregate\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/query.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Query\\execute_aggregate\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/query.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Query\\execute_get_event_schema\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/query.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Query\\execute_get_event_schema\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/query.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Query\\execute_query_events\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/query.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Query\\execute_query_events\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/query.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Query\\execute_search_content\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/query.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Query\\execute_search_content\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/query.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Query\\get_available_fields\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/query.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Realtime\\execute_get_concurrent_visitors\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/realtime.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Realtime\\execute_get_concurrent_visitors\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/realtime.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Realtime\\execute_get_trending_content\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/realtime.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Realtime\\execute_get_trending_content\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/realtime.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Variants\\build_variant_block\(\) has parameter \$attrs with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/variants.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Variants\\build_variant_block\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/variants.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Variants\\ensure_fallback\(\) has parameter \$variants with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/variants.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Variants\\ensure_fallback\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/variants.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Variants\\get_variant_blocks\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/variants.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Abilities\\Variants\\save_variant_blocks\(\) has parameter \$variants with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/abilities/variants.php
+
+		-
+			message: '#^Cannot access property \$id on WP_Screen\|null\.$#'
+			identifier: property.nonObject
+			count: 2
+			path: inc/admin/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Admin\\plugin_row_meta\(\) has parameter \$plugin_data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/admin/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Admin\\render_config_settings_field\(\) has parameter \$args with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/admin/namespace.php
+
+		-
+			message: '#^Parameter \#2 \$args of function wp_remote_post expects array\{method\?\: string, timeout\?\: float, redirection\?\: int, httpversion\?\: string, user\-agent\?\: string, reject_unsafe_urls\?\: bool, blocking\?\: bool, headers\?\: array\|string, \.\.\.\}, array\{headers\: array\{Content\-Type\: ''application/json''\}, body\: non\-empty\-string\|false\} given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/admin/namespace.php
+
+		-
+			message: '#^Parameter \#4 \$ver of function wp_enqueue_style expects bool\|string\|null, int\<0, max\>\|false given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/admin/namespace.php
+
+		-
+			message: '#^Cannot access property \$post_author on WP_Post\|WP_Post_Type\|WP_Term\|WP_User\|null\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/analytics/namespace.php
+
+		-
+			message: '#^Cannot access property \$post_type on WP_Post\|WP_Post_Type\|WP_Term\|WP_User\|null\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/analytics/namespace.php
+
+		-
+			message: '#^Cannot access property \$slug on WP_Post\|WP_Post_Type\|WP_Term\|WP_User\|null\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/analytics/namespace.php
+
+		-
+			message: '#^Cannot access property \$taxonomy on WP_Post\|WP_Post_Type\|WP_Term\|WP_User\|null\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/analytics/namespace.php
+
+		-
+			message: '#^Cannot access property \$user_nicename on WP_Post\|WP_Post_Type\|WP_Term\|WP_User\|null\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/analytics/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Analytics\\enqueue_scripts\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/analytics/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Analytics\\get_client_side_data\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/analytics/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Analytics\\setup\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/analytics/namespace.php
+
+		-
+			message: '#^Offset ''app_id'' might not exist on array\|null\.$#'
+			identifier: offsetAccess.notFound
+			count: 1
+			path: inc/analytics/namespace.php
+
+		-
+			message: '#^Property Altis\\Accelerate\\API\\Filter\:\:\$audience type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/class-filter.php
+
+		-
+			message: '#^Property Altis\\Accelerate\\API\\Filter\:\:\$dimensions type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/class-filter.php
+
+		-
+			message: '#^Access to an undefined property object\:\:\$bounce\.$#'
+			identifier: property.notFound
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Access to an undefined property object\:\:\$returning\.$#'
+			identifier: property.notFound
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Access to an undefined property object\:\:\$uniques\.$#'
+			identifier: property.notFound
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Access to an undefined property object\:\:\$views\.$#'
+			identifier: property.notFound
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Argument of an invalid type array\<int\|WP_Post\>\|null supplied for foreach, only iterables are supported\.$#'
+			identifier: foreach.nonIterable
+			count: 2
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Cannot access property \$ID on int\|WP_Post\.$#'
+			identifier: property.nonObject
+			count: 23
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Cannot access property \$labels on WP_Post_Type\|null\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Cannot access property \$post_author on int\|WP_Post\.$#'
+			identifier: property.nonObject
+			count: 3
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Cannot access property \$post_content on int\|WP_Post\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Cannot access property \$post_date on int\|WP_Post\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Cannot access property \$post_name on int\|WP_Post\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Cannot access property \$post_parent on int\|WP_Post\.$#'
+			identifier: property.nonObject
+			count: 3
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Cannot access property \$post_type on int\|WP_Post\.$#'
+			identifier: property.nonObject
+			count: 5
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Cannot access property \$public on WP_Post_Type\|null\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\apply_dimension_filters\(\) has parameter \$query_params with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\build_time_bucket_expr\(\) has parameter \$site_tz with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\collect_aggregation\(\) has parameter \$aggregation with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\collect_aggregation\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\get_aggregations\(\) has parameter \$fields with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\get_aggregations\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\get_block_preview_thumbnail\(\) has parameter \$height with no type specified\.$#'
+			identifier: missingType.parameter
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\get_block_preview_thumbnail\(\) has parameter \$width with no type specified\.$#'
+			identifier: missingType.parameter
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\get_block_preview_thumbnail\(\) should return string but returns string\|false\.$#'
+			identifier: return.type
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\get_diff\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\get_graph_data\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\get_post_diff_data\(\) has parameter \$post_ids with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\get_post_diff_data\(\) has parameter \$resolution with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\get_post_diff_data\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\get_referer_interval_segments\(\) has parameter \$query_params with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\get_referer_interval_segments\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\get_stats\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\get_stats_aggregations\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\get_top_data\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\register_term_aggregation\(\) has parameter \$options with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\relativize_urls\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\relativize_urls\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\API\\site_timezone_is_whole_hour\(\) has parameter \$site_tz with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Parameter \#1 \$post of function get_post_type expects int\|WP_Post\|null, float\|int\|string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Parameter \#1 \.\.\.\$arrays of function array_merge expects array, array\<int\|WP_Post\>\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Parameter \#2 \.\.\.\$arrays of function array_merge expects array, array\<int\|WP_Post\>\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Parameter \#2 \.\.\.\$values of function sprintf expects bool\|float\|int\|string\|null, array\|string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Possibly invalid array key type array\|string\.$#'
+			identifier: offsetAccess.invalidOffset
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Property WP_Query\:\:\$posts \(array\<int\|WP_Post\>\|null\) does not accept array\<array\<string, array\<string, mixed\>\|bool\|int\|string\|null\>\|int\|WP_Post\>\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Property WP_Query\:\:\$posts \(array\<int\|WP_Post\>\|null\) does not accept array\<array\<string, mixed\>\|int\|WP_Post\>\.$#'
+			identifier: assign.propertyType
+			count: 4
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Unable to resolve the template type T in call to function array_values$#'
+			identifier: argument.templateType
+			count: 1
+			path: inc/api/namespace.php
+
+		-
+			message: '#^Cannot access property \$id on WP_Screen\|null\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\admin_enqueue_scripts\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\admin_page\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\build_audience_query\(\) has parameter \$audience with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\build_audience_query\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\get_audience\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\get_audience_config\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\get_estimate\(\) has parameter \$audience with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\get_estimate\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\get_field_data\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\get_field_list\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\get_fields\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\get_single_field_data\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\modal_portal\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\pre_get_posts\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\query_audiences\(\) has parameter \$args with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\query_audiences\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\query_audiences\(\) should return array but returns array\<int\|WP_Post\>\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\register_default_event_data_maps\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\register_field\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\register_field\(\) has parameter \$options with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\register_post_type\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\register_scripts\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\save_audience\(\) has parameter \$audience with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\save_post\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\save_post\(\) has parameter \$post with no type specified\.$#'
+			identifier: missingType.parameter
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\set_menu_order\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\set_menu_order\(\) has parameter \$postarr with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\set_menu_order\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\setup\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Parameter \#1 \$args of function wp_parse_args expects array\|object\|string, array\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/audiences/namespace.php
+
+		-
+			message: '#^Cannot access property \$cap on WP_Post_Type\|null\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/audiences/rest_api/class-posts-controller.php
+
+		-
+			message: '#^Cannot access property \$cap on WP_Post_Type\|null\.$#'
+			identifier: property.nonObject
+			count: 2
+			path: inc/audiences/rest_api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\REST_API\\get_audience_schema\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/rest_api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\REST_API\\get_estimate_schema\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/rest_api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\REST_API\\get_group_schema\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/rest_api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\REST_API\\get_rule_schema\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/rest_api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\REST_API\\init\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/audiences/rest_api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\REST_API\\sanitize_estimate_audience\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/audiences/rest_api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Audiences\\REST_API\\setup\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/audiences/rest_api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blocks\\Broadcast\\enqueue_assets\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/blocks/broadcast/register.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blocks\\Broadcast\\render_block\(\) has parameter \$attributes with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/blocks/broadcast/register.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blocks\\Broadcast\\setup\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/blocks/broadcast/register.php
+
+		-
+			message: '#^Offset ''script'' might not exist on array\{style\: string, script\: string\}\|null\.$#'
+			identifier: offsetAccess.notFound
+			count: 1
+			path: inc/blocks/broadcast/register.php
+
+		-
+			message: '#^Parameter \#1 \$callback of function array_map expects \(callable\(int\|WP_Post\)\: mixed\)\|null, Closure\(WP_Post\)\: non\-falsy\-string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/blocks/broadcast/register.php
+
+		-
+			message: '#^Parameter \#2 \$array of function array_map expects array, array\<int\|WP_Post\>\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/blocks/broadcast/register.php
+
+		-
+			message: '#^Access to an undefined property stdClass\|WP_Error\:\:\$conversions\.$#'
+			identifier: property.notFound
+			count: 2
+			path: inc/blocks/namespace.php
+
+		-
+			message: '#^Access to an undefined property stdClass\|WP_Error\:\:\$loads\.$#'
+			identifier: property.notFound
+			count: 2
+			path: inc/blocks/namespace.php
+
+		-
+			message: '#^Access to an undefined property stdClass\|WP_Error\:\:\$post_ids\.$#'
+			identifier: property.notFound
+			count: 1
+			path: inc/blocks/namespace.php
+
+		-
+			message: '#^Access to an undefined property stdClass\|WP_Error\:\:\$unique_conversions\.$#'
+			identifier: property.notFound
+			count: 2
+			path: inc/blocks/namespace.php
+
+		-
+			message: '#^Access to an undefined property stdClass\|WP_Error\:\:\$unique_loads\.$#'
+			identifier: property.notFound
+			count: 2
+			path: inc/blocks/namespace.php
+
+		-
+			message: '#^Access to an undefined property stdClass\|WP_Error\:\:\$unique_views\.$#'
+			identifier: property.notFound
+			count: 2
+			path: inc/blocks/namespace.php
+
+		-
+			message: '#^Access to an undefined property stdClass\|WP_Error\:\:\$variant\.$#'
+			identifier: property.notFound
+			count: 1
+			path: inc/blocks/namespace.php
+
+		-
+			message: '#^Access to an undefined property stdClass\|WP_Error\:\:\$views\.$#'
+			identifier: property.notFound
+			count: 2
+			path: inc/blocks/namespace.php
+
+		-
+			message: '#^Cannot access property \$ID on WP_Post\|null\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blocks\\filter_excerpt_allowed_wrapper_blocks\(\) has parameter \$allowed_blocks with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blocks\\filter_excerpt_allowed_wrapper_blocks\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blocks\\get_block_post\(\) should return WP_Post\|null but returns int\|WP_Post\.$#'
+			identifier: return.type
+			count: 1
+			path: inc/blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blocks\\get_block_settings\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blocks\\get_views\(\) has parameter \$args with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blocks\\get_views\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blocks\\setup\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/blocks/namespace.php
+
+		-
+			message: '#^Offset ''script'' might not exist on array\{style\: string, script\: string\}\|null\.$#'
+			identifier: offsetAccess.notFound
+			count: 2
+			path: inc/blocks/namespace.php
+
+		-
+			message: '#^Parameter \#1 \$args of function wp_parse_args expects array\|object\|string, array\|int given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/blocks/namespace.php
+
+		-
+			message: '#^Parameter \#1 \$json of function json_decode expects string, string\|false given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/blocks/namespace.php
+
+		-
+			message: '#^Cannot access property \$cap on WP_Post_Type\|null\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/blocks/rest_api/class-posts-controller.php
+
+		-
+			message: '#^Cannot access property \$post_content on WP_Post\|null\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/blocks/rest_api/class-posts-controller.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Blocks\\REST_API\\Posts_Controller\:\:get_subtype\(\) has parameter \$post with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/blocks/rest_api/class-posts-controller.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Blocks\\REST_API\\Posts_Controller\:\:get_variants\(\) has parameter \$post with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/blocks/rest_api/class-posts-controller.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Blocks\\REST_API\\Posts_Controller\:\:get_variants\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/blocks/rest_api/class-posts-controller.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Blocks\\REST_API\\Posts_Controller\:\:prepare_links\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/blocks/rest_api/class-posts-controller.php
+
+		-
+			message: '#^Parameter \#1 \$index of function Altis\\Accelerate\\Utils\\get_letter expects int, int\|string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/blocks/rest_api/class-posts-controller.php
+
+		-
+			message: '#^Parameter \#1 \$route_namespace of function register_rest_route expects non\-falsy\-string, string given\.$#'
+			identifier: argument.type
+			count: 2
+			path: inc/blocks/rest_api/class-posts-controller.php
+
+		-
+			message: '#^Cannot access property \$cap on WP_Post_Type\|null\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/blocks/rest_api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blocks\\REST_API\\get_variants_data_schema\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/blocks/rest_api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blocks\\REST_API\\handle_views_request\(\) should return WP_REST_Response but returns WP_Error\|WP_REST_Response\.$#'
+			identifier: return.type
+			count: 1
+			path: inc/blocks/rest_api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blocks\\REST_API\\setup\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/blocks/rest_api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blocks\\Shim\\render_block\(\) has parameter \$attributes with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/blocks/shim/register.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blocks\\Shim\\setup\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/blocks/shim/register.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blocks\\Shim\\ssr_inner_blocks_shim\(\) has parameter \$block with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/blocks/shim/register.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blocks\\Shim\\ssr_inner_blocks_shim\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/blocks/shim/register.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blueprints\\admin_enqueue_scripts\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/blueprints/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blueprints\\enqueue_editor_assets\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/blueprints/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blueprints\\ensure_blueprints_table\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/blueprints/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blueprints\\register_rest_routes\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/blueprints/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blueprints\\register_scripts\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/blueprints/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Blueprints\\setup\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/blueprints/namespace.php
+
+		-
+			message: '#^Parameter \#1 \$callback of function array_map expects \(callable\(WP_Post_Type\|null\)\: mixed\)\|null, Closure\(WP_Post_Type\)\: array\{name\: string, label\: mixed, singular_label\: mixed\} given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/broadcast/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Dashboard\\get_preview_editor_styles\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/dashboard/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Dashboard\\render_analytics_page\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/dashboard/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Dashboard\\render_styleguide_page\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/dashboard/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Dashboard\\setup\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/dashboard/namespace.php
+
+		-
+			message: '#^Parameter \#1 \$callback of function array_map expects \(callable\(WP_Post_Type\|null\)\: mixed\)\|null, Closure\(WP_Post_Type\)\: array\{name\: string, label\: mixed, singular_label\: mixed\} given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/dashboard/namespace.php
+
+		-
+			message: '#^Parameter \#4 \$ver of function wp_enqueue_style expects bool\|string\|null, int\<0, max\>\|false given\.$#'
+			identifier: argument.type
+			count: 2
+			path: inc/dashboard/namespace.php
+
+		-
+			message: '#^Parameter \#1 \$query of method wpdb\:\:prepare\(\) expects literal\-string, non\-falsy\-string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/experiments/class-experiment-query.php
+
+		-
+			message: '#^Parameter \#1 \$value of function count expects array\|Countable, list\<stdClass\>\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/experiments/class-experiment-query.php
+
+		-
+			message: '#^Parameter \#2 \$results of class Foundry\\Database\\QueryResults constructor expects array\<int, object\>, list\<stdClass\>\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/experiments/class-experiment-query.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Experiments\\Experiment\:\:find_one\(\) has parameter \$where with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/class-experiment.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Experiments\\Experiment\:\:to_array\(\) should return array\{id\: int\|null, subject_post_id\: int, test_id\: string, type\: ''abtest''\|''personalization'', status\: ''completed''\|''draft''\|''paused''\|''running'', title\: string, goal\: string, traffic_percentage\: int, \.\.\.\} but returns array\{id\: int\|null, subject_post_id\: int, test_id\: string, type\: string, status\: string, title\: string, goal\: string, traffic_percentage\: int, \.\.\.\}\.$#'
+			identifier: return.type
+			count: 1
+			path: inc/experiments/class-experiment.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Experiments\\Experiments_Command\:\:get_item_schema\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/class-experiments-command.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Experiments\\Experiments_Command\:\:migrate\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/class-experiments-command.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Experiments\\Experiments_Command\:\:migrate\(\) has parameter \$args with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/class-experiments-command.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Experiments\\Experiments_Command\:\:migrate\(\) has parameter \$assoc_args with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/class-experiments-command.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Experiments\\Experiments_Command\:\:prepare_changes_for_database\(\) has parameter \$assoc_args with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/class-experiments-command.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Experiments\\Experiments_Command\:\:prepare_model_for_output\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/class-experiments-command.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Experiments\\Experiments_List_Table\:\:get_actions\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/class-experiments-list-table.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Experiments\\Experiments_List_Table\:\:get_item_schema\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/class-experiments-list-table.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Experiments\\Experiments_List_Table\:\:prepare_actions_for_output\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/class-experiments-list-table.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Experiments\\Experiments_List_Table\:\:prepare_items\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/class-experiments-list-table.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Experiments\\Experiments_List_Table\:\:prepare_model_for_output\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/class-experiments-list-table.php
+
+		-
+			message: '#^Parameter \#1 \$text of function esc_html expects string, int\|string\|false given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/experiments/class-experiments-list-table.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\FeaturedImages\\init\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/featured-images/namespace.php
+
+		-
+			message: '#^Argument of an invalid type array\<int\|WP_Post\>\|null supplied for foreach, only iterables are supported\.$#'
+			identifier: foreach.nonIterable
+			count: 1
+			path: inc/experiments/migration.php
+
+		-
+			message: '#^Parameter \#1 \$post_id of function Altis\\Accelerate\\Experiments\\Migration\\create_experiment_from_meta expects int, int\|WP_Post given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/experiments/migration.php
+
+		-
+			message: '#^Argument of an invalid type array\<int\|WP_Post\>\|null supplied for foreach, only iterables are supported\.$#'
+			identifier: foreach.nonIterable
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Cannot access property \$post_author on WP_Post\|null\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Cannot access property \$post_title on WP_Post\|null\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Cannot access property \$post_type on WP_Screen\|null\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\analyse_ab_test_results\(\) has parameter \$aggregations with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\analyse_ab_test_results\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\build_live_ab_test_results\(\) has parameter \$aggregations with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\build_live_ab_test_results\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\calculate_bayesian_p2bb\(\) has parameter \$variants_data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\calculate_bayesian_p2bb\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\calculate_beta_parameters\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\compute_bandit_weights\(\) has parameter \$variants_data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\end_ab_test_for_post\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\enqueue_overview_assets\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\enqueue_scripts\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\ensure_experiments_table\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\get_ab_test_results_for_post\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\get_ab_test_variant_traffic_percentage_for_post\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\get_ab_test_variants_for_post\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\get_goals\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\get_post_ab_test\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\get_post_ab_tests\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\handle_backfill_cron\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\handle_post_ab_test_cron\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\maybe_run_backfill\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\output_ab_test_html_for_post\(\) has parameter \$args with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\output_ab_test_html_for_post\(\) should return string\|null but returns string\|false\.$#'
+			identifier: return.type
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\prepare_variants_for_bayesian\(\) has parameter \$aggregations with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\prepare_variants_for_bayesian\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\register_admin_page\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\register_goal\(\) has parameter \$args with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\register_post_ab_test\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\register_post_ab_test\(\) has parameter \$options with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\register_post_ab_tests_rest_fields\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\render_admin_page\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\reorder_admin_submenu\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\save_ab_test_results_for_post\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\save_ab_test_results_for_post\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\send_post_ab_test_notification\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\setup\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\update_ab_test_end_time_for_post\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\update_ab_test_results_for_post\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\update_ab_test_results_for_post\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\update_ab_test_start_time_for_post\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\update_ab_test_traffic_percentage_for_post\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\update_ab_test_variant_traffic_percentage_for_post\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\update_ab_test_variants_for_post\(\) has parameter \$variants with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\update_ab_test_variants_for_post\(\) should return bool but returns bool\|int\.$#'
+			identifier: return.type
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\update_has_ab_test_ended_for_post\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\update_is_ab_test_paused_for_post\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\update_is_ab_test_started_for_post\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Parameter \#1 \$text of function esc_attr expects string, string\|false given\.$#'
+			identifier: argument.type
+			count: 2
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Parameter \#1 \.\.\.\$arg1 of function min expects non\-empty\-array, array\<int\<0, max\>, int\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Parameter \#2 \$post_id of function Altis\\Accelerate\\Experiments\\process_post_ab_test_result expects int, int\|WP_Post given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Parameter \#4 \$ver of function wp_enqueue_style expects bool\|string\|null, int\<0, max\>\|false given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/experiments/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\REST_API\\build_search_clause\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/rest_api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\REST_API\\map_type_to_where\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/rest_api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\REST_API\\register_routes\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/rest_api/namespace.php
+
+		-
+			message: '#^Parameter \#1 \$where of static method Altis\\Accelerate\\Experiments\\Experiment\:\:query\(\) expects array\<string, mixed\>, array\<int\|string, mixed\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/experiments/rest_api/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\Titles\\add_title_ab_test_to_post_title_block\(\) has parameter \$block with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/experiments/titles/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Experiments\\Titles\\init\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/experiments/titles/namespace.php
+
+		-
+			message: '#^Cannot access property \$key on stdClass\|false\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/export/cron/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Export\\Cron\\setup_cron_interval\(\) has parameter \$schedules with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/export/cron/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Export\\Cron\\setup_cron_interval\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/export/cron/namespace.php
+
+		-
+			message: '#^Cannot access property \$term_id on WP_Term\|true\.$#'
+			identifier: property.nonObject
+			count: 2
+			path: inc/global-blocks/connections.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\Connections\\bootstrap\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/global-blocks/connections.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\Connections\\get_post_types_with_reusable_blocks\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/connections.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\Connections\\manage_wp_block_posts_columns\(\) has parameter \$columns with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/connections.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\Connections\\manage_wp_block_posts_columns\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/connections.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\Connections\\register_relationship_taxonomy\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/global-blocks/connections.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\Connections\\usage_column_output\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/global-blocks/connections.php
+
+		-
+			message: '#^Parameter \#1 \$term of function Altis\\Accelerate\\GlobalBlocks\\Connections\\shadow_term_in_sync expects WP_Term, WP_Term\|true given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/global-blocks/connections.php
+
+		-
+			message: '#^Parameter \#1 \$url of function esc_url expects string, string\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/global-blocks/connections.php
+
+		-
+			message: '#^Cannot access property \$cap on WP_Post_Type\|null\.$#'
+			identifier: property.nonObject
+			count: 3
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Cannot access property \$labels on WP_Post_Type\|null\.$#'
+			identifier: property.nonObject
+			count: 3
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Cannot access property \$menu_icon on WP_Post_Type\|null\.$#'
+			identifier: property.nonObject
+			count: 5
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Cannot access property \$menu_position on WP_Post_Type\|null\.$#'
+			identifier: property.nonObject
+			count: 2
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Cannot access property \$show_in_menu on WP_Post_Type\|null\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Cannot access property \$user_nicename on WP_User\|false\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\add_block_admin_bar_menu_items\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\admin_menu\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\bootstrap\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\get_fallback_variant\(\) has parameter \$inner_blocks with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\get_fallback_variant\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\get_variants\(\) has parameter \$inner_blocks with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\get_variants\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\insert_reusable_block_post_data\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\insert_reusable_block_post_data\(\) has parameter \$postarr with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\insert_reusable_block_post_data\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\is_fallback_variant\(\) has parameter \$attrs with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\manage_wp_block_posts_columns\(\) has parameter \$columns with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\manage_wp_block_posts_columns\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\override_block_type_metadata\(\) has parameter \$metadata with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\override_block_type_metadata\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\render_block\(\) has parameter \$parsed_block with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\show_wp_block_in_menu\(\) has parameter \$args with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\show_wp_block_in_menu\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\type_column_output\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Offset ''class''\|''paused''\|''traffic\-percentage''\|''variant\-weights''\|''winner'' might not exist on array\{class\: non\-falsy\-string, paused\?\: '''', winner\?\: string, traffic\-percentage\?\: int, variant\-weights\?\: non\-empty\-string\|false\}\.$#'
+			identifier: offsetAccess.notFound
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Parameter \#1 \$blocks of function serialize_blocks expects array\<int\|string, array\{blockName\: string\|null, attrs\: array, innerBlocks\: array\<array\>, innerHTML\: string, innerContent\: array\}\>, array\<array\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Parameter \#1 \$text of function esc_attr expects string, int\|string\|false given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Parameter \#1 \$text of function esc_attr expects string, string\|false given\.$#'
+			identifier: argument.type
+			count: 2
+			path: inc/global-blocks/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\REST_API\\bootstrap\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/global-blocks/rest-api/namespace.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\GlobalBlocks\\REST_API\\Relationships\\REST_Endpoint\:\:get_item_schema\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/rest-api/relationships/class-rest-endpoint.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\GlobalBlocks\\REST_API\\Relationships\\REST_Endpoint\:\:get_items\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/rest-api/relationships/class-rest-endpoint.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\GlobalBlocks\\REST_API\\Relationships\\REST_Endpoint\:\:register_routes\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/global-blocks/rest-api/relationships/class-rest-endpoint.php
+
+		-
+			message: '#^Parameter \#1 \$route_namespace of function register_rest_route expects non\-falsy\-string, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/global-blocks/rest-api/relationships/class-rest-endpoint.php
+
+		-
+			message: '#^Parameter \#2 \$route of function register_rest_route expects non\-falsy\-string, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/global-blocks/rest-api/relationships/class-rest-endpoint.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\GlobalBlocks\\REST_API\\Search\\REST_Endpoint\:\:get_items\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/rest-api/search/class-rest-endpoint.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\GlobalBlocks\\REST_API\\Search\\REST_Endpoint\:\:register_routes\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/global-blocks/rest-api/search/class-rest-endpoint.php
+
+		-
+			message: '#^Parameter \#1 \$route_namespace of function register_rest_route expects non\-falsy\-string, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/global-blocks/rest-api/search/class-rest-endpoint.php
+
+		-
+			message: '#^Parameter \#2 \$route of function register_rest_route expects non\-falsy\-string, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/global-blocks/rest-api/search/class-rest-endpoint.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\Variant\\bootstrap\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/global-blocks/variant/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\GlobalBlocks\\Variant\\render_block\(\) has parameter \$attributes with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/global-blocks/variant/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Integrations\\ACF\\find_acf_blocks\(\) has parameter \$blocks with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/integrations/acf/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Integrations\\ACF\\find_acf_blocks\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/integrations/acf/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Integrations\\ACF\\find_unsupported_post_meta_blocks\(\) has parameter \$blocks with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/integrations/acf/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Integrations\\ACF\\find_unsupported_post_meta_blocks\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/integrations/acf/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Integrations\\ACF\\get_setting_value\(\) has parameter \$keys with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/integrations/acf/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Integrations\\ACF\\get_status\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/integrations/acf/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\accelerate_dashboard_remote_request\(\) has parameter \$args with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\extend_environment_traits\(\) has parameter \$traits with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\extend_environment_traits\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\get_config\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/namespace.php
+
+		-
+			message: '#^Parameter \#2 \$args of function wp_remote_request expects array\{method\?\: string, timeout\?\: float, redirection\?\: int, httpversion\?\: string, user\-agent\?\: string, reject_unsafe_urls\?\: bool, blocking\?\: bool, headers\?\: array\|string, \.\.\.\}, array\{headers\: array\{Authorization\: non\-falsy\-string, Accept\: ''application/json'', Content\-Type\: ''application/json''\}, method\: string, timeout\: 60, body\?\: non\-empty\-string\|false\} given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Preview\\get_script_data\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/preview/namespace.php
+
+		-
+			message: '#^Cannot access property \$post_type on WP_Post\|null\.$#'
+			identifier: property.nonObject
+			count: 3
+			path: inc/telemetry/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Telemetry\\enrich_message_with_site_group\(\) has parameter \$message with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/telemetry/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Telemetry\\enrich_message_with_site_group\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/telemetry/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Telemetry\\get_environment_details\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/telemetry/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Telemetry\\handle_telemetry_endpoint\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/telemetry/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Telemetry\\maybe_track_activation_event\(\) has parameter \$properties with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/telemetry/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Telemetry\\track\(\) has parameter \$message with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/telemetry/namespace.php
+
+		-
+			message: '#^Parameter \#1 \$post of function Altis\\Accelerate\\Blocks\\get_block_type expects int\|WP_Post, WP_Post\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/telemetry/namespace.php
+
+		-
+			message: '#^Parameter \#1 \$string of function strtolower expects string, string\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/telemetry/namespace.php
+
+		-
+			message: '#^Parameter \#2 \$data of function hash expects string, string\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/telemetry/namespace.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Traffic_Generator\\CLI_Command\:\:generate_event_data\(\) has parameter \$dynamic_attributes with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/traffic-generator/class-cli-command.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Traffic_Generator\\CLI_Command\:\:generate_event_data\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/traffic-generator/class-cli-command.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Traffic_Generator\\CLI_Command\:\:posts\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/traffic-generator/class-cli-command.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Traffic_Generator\\CLI_Command\:\:posts\(\) has parameter \$args with no type specified\.$#'
+			identifier: missingType.parameter
+			count: 1
+			path: inc/traffic-generator/class-cli-command.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Traffic_Generator\\CLI_Command\:\:posts\(\) has parameter \$assoc_args with no type specified\.$#'
+			identifier: missingType.parameter
+			count: 1
+			path: inc/traffic-generator/class-cli-command.php
+
+		-
+			message: '#^Method Altis\\Accelerate\\Traffic_Generator\\CLI_Command\:\:send_events_batch\(\) has parameter \$events_batch with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/traffic-generator/class-cli-command.php
+
+		-
+			message: '#^Parameter \#2 \$args of function wp_remote_post expects array\{method\?\: string, timeout\?\: float, redirection\?\: int, httpversion\?\: string, user\-agent\?\: string, reject_unsafe_urls\?\: bool, blocking\?\: bool, headers\?\: array\|string, \.\.\.\}, array\{body\: non\-empty\-string\|false, headers\: array\{Content\-Type\: ''application/json''\}, timeout\: 30\} given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/traffic-generator/class-cli-command.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Traffic_Generator\\bootstrap\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: inc/traffic-generator/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Utils\\composite_stddev\(\) has parameter \$group_counts with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Utils\\composite_stddev\(\) has parameter \$means with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Utils\\composite_stddev\(\) has parameter \$stddevs with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Utils\\date_in_milliseconds\(\) should return int\|null but returns float\|int\<min, \-1000\>\|int\<1000, max\>\.$#'
+			identifier: return.type
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Utils\\find_best_accept_header_match\(\) has parameter \$parsed with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Utils\\flatten_array\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Utils\\flatten_array\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Utils\\get_asset_manifest\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Utils\\get_countries\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Utils\\merge_aggregates\(\) has parameter \$current with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Utils\\merge_aggregates\(\) has parameter \$new with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Utils\\merge_aggregates\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Utils\\normalise_histogram\(\) has parameter \$histogram with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Utils\\normalise_histogram\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Utils\\parse_accept_header\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Utils\\query\(\) has parameter \$params with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Utils\\register_assets\(\) has parameter \$options with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Utils\\register_assets\(\) should return array\{style\: string, script\: string\}\|null but returns array\.$#'
+			identifier: return.type
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Utils\\sort_by\(\) has parameter \$list with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Function Altis\\Accelerate\\Utils\\sort_by\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Parameter \#1 \$json of function json_decode expects string, string\|false given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Parameter \#3 \$subject of function str_replace expects array\<string\>\|string, string\|false given\.$#'
+			identifier: argument.type
+			count: 1
+			path: inc/utils/namespace.php
+
+		-
+			message: '#^Trying to invoke ''Asset_Loader…'' but it might not be a callable\.$#'
+			identifier: callable.nonCallable
+			count: 2
+			path: inc/utils/namespace.php

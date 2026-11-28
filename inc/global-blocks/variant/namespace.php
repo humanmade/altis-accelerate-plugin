@@ -1,14 +1,14 @@
 <?php
 /**
- * Global Block Variant Block Server Side.
+ * Synced Pattern Block Variant Block Server Side.
  *
- * @phpcs:disable HM.Files.NamespaceDirectoryName.NameMismatch
- * @phpcs:disable HM.Files.FunctionFileName.WrongFile
  *
  * @package aws-analytics
  */
 
 namespace Altis\Accelerate\GlobalBlocks\Variant;
+
+use Altis\Accelerate\GlobalBlocks;
 
 const BLOCK = 'altis/variant';
 
@@ -33,7 +33,7 @@ function bootstrap() {
  * @return string The final rendered block markup, as an HTML string.
  */
 function render_block( array $attributes, ?string $inner_content = '' ) : string {
-	$fallback = $attributes['fallback'] ?? false;
+	$fallback = GlobalBlocks\is_fallback_variant( $attributes );
 	$goal = $attributes['goal'] ?? '';
 	$audience = $attributes['audience'] ?? 0;
 	$percentage = $attributes['percentage'] ?? '';
