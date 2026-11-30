@@ -1,70 +1,101 @@
-=== Altis Accelerate ===
-Contributors: altisdxp
-Tags: analytics, personalization, a/b testing, experimentation, dxp, ai, openai
-Requires at least: 5.8
-Tested up to: 6.1
+=== Accelerate: A/B Testing, Personalization and Analytics ===
+Contributors: humanmade
+Tags: a/b testing, ab testing, split testing, personalization, analytics
+Requires at least: 6.4
+Tested up to: 7.1
 Stable tag: STABLE_TAG
-Requires PHP: 7.4
+Requires PHP: 8.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Supercharge your WordPress blocks. Accelerate increases your sites engagement by extending WordPress blocks with marketing and AI capabilities.
+A/B test and personalize any block in the WordPress block editor, with first-party analytics built in. Free up to a million page views a month.
 
 == Description ==
 
-**Drive higher engagement with your content today**. Altis Accelerate seamlessly integrates and extends the Block Editor to give you unparalleled access to the next generation of marketing technologies. We provide all these tools on top of Reusable Blocks, which we call Global Blocks.
+Accelerate is a WordPress plugin for A/B testing, personalization and analytics, made by Human Made, the enterprise WordPress agency. It works inside the block editor: duplicate any block to test a new version, or show a different version to each audience, then read the results in wp-admin. It works with full-page caching, and the data comes from your own site, not a third-party tag.
 
-While Altis is still in beta, we have released the following features.
+Full documentation lives at [accelerateplugin.com/docs](https://www.accelerateplugin.com/docs/).
 
-### Features:
-- **Global Blocks**, we extend resuable blocks to bring them to the front of your editing experience.
-- **AI-Powered Content**, quickly create content and layout using our AI backend (free, no OpenAI key required)
-- **Native Block-Level Analytics**, our in-house analytics solution built specifically for blocks — clickthroughs, conversions are tracked by us and owned by you (with a maximum 90-day retention).
-- **A/B Testing Blocks**, create multiple variants within a block and compare their performance.
-- **Personalization Blocks**, create variants for different audiences within a block.
-- **Broadcast Blocks**, quickly advertise and promote blocks throughout your site. Once you add a Broadcast Block via editor or in the template code, you can add as many reusable blocks to its rotation as you want, also receiving impression insights.
-- **Content Explorer**, a new way to view your sites content and performance, including seeing all your reusable blocks in one place. Finally a dashboard made for marketers.
+= A/B testing in the block editor =
 
-All of these use our native analytics backbone which complies with GDPR (see below)
+* Test any block in a post, page or synced pattern: a headline, a button, an image, a call to action or a whole section.
+* Test a post's title and featured image without duplicating a block, which suits headline testing on news and publishing sites.
+* Read a live probability that each version is the best, at any time, instead of waiting for a fixed sample size.
+* Traffic shifts toward the stronger version as evidence builds, so fewer visitors see the weaker one.
+* Apply the winner in one click and it becomes the content.
 
-**Important:** In order to use Altis Accelerate, you'll need to register for an account. If you don't already have one, you can create one as part of the plugin installation process. This is required for our backend AI and analytics services.
+= Personalization for different visitors =
 
-### FAQ
+* Show a different version of any block to each audience: by country, device, behaviour on your site, or UTM campaign.
+* Build audiences without code and reuse them across the site.
+* Everyone outside an audience sees the default block, and pages stay cacheable.
 
-**How do I use Altis Accelerate?**
-Please refer to our [User Guide for Altis Accelerate](https://altis-dxp.notion.site/Altis-Accelerate-Guide-90581042329742538523ebddb41f1d4f) during our beta phase.
+= First-party analytics in wp-admin =
 
-**How is the analytics hosted?**
-During this beta phase, all data is stored in the EU (specifically in Frankfurt, Germany). We may offer other jurisdictions in the future — please let us know if you have any requests with regards to jurisdictions .Data is never shared with third parties, or transferred out of the region. Everything is hosted at AWS and automatically deleted after 90 days.
+* Visitors, page views, engaged time, sources and devices, per page and per block.
+* The same data powers every A/B test and audience.
+* Analytics data is stored in the EU and works with the WP Consent API.
 
-All data collected by Altis Accelerate is subject to the European GDPR regulations, as processed by Human Made Ltd, a UK registered company.
+= Content promotion =
 
-Altis Accelerate is business-to-business software, and contractual terms including consent may apply per your contract. We automatically collect business-level usage data under the terms of these contractual agreements, and you can choose to opt-in to providing personal data to help us make our product better.
+* Broadcast blocks rotate campaigns or announcements through one slot, placed anywhere on the site, with performance tracked per block.
 
-Data about your visitors is automatically collected by Altis Accelerate to power analytics and personalisation features, based on the visitor’s opt-in status.
+= For AI agents =
+
+* Accelerate registers abilities through the WordPress Abilities API, available over MCP, so agents such as Claude Code or Cursor can read analytics, run A/B tests and personalize content. The Abilities API is in experimental preview.
+
+= Pricing =
+
+Free up to one million tracked page views a month, with A/B testing, personalization and analytics included and no credit card. Premium is $150 a month for up to ten million page views. Agency and Enterprise plans are scoped with you. See [accelerateplugin.com/pricing](https://www.accelerateplugin.com/pricing/).
 
 == Screenshots ==
 
-1. Global Blocks, with one click any block shows our native analytics with event-tracking of your choice.
-2. AI-Assistant, free to generate content and layout easily.
-3. A/B Testing, easily upgrade any Global Block to carry additional variants and improvement metrics.
-4. Personalization, easily create custom audiences to target with different block variants.
-5. Smart Block Locking, never accidentally edit site-wide content anymore,
-6. Content Explorer, see all your content types and performance in one place.
+1. A/B testing: create versions of any block and let real visitor data pick the winner.
+2. Personalization: show the right version of a block to each audience.
+3. Audience builder: define and manage visitor segments without code.
+4. Content promotion: place and rotate any block in chosen locations across the site.
+5. Dashboard: track every test and personalized block in one place.
 
 == Installation ==
 
-Install the plugin, follow the steps to register an account (free, and required to make use of our AI and analytics services)
+1. Install and activate the plugin from Plugins > Add New.
+2. Follow the prompts to register a free Accelerate account, which connects your site to the analytics service.
+3. Open any post or page in the block editor to create your first A/B test or personalized block.
 
-Please find the [User Guide for Altis Accelerate here](https://altis-dxp.notion.site/Altis-Accelerate-Guide-90581042329742538523ebddb41f1d4f) during our beta phase.
-
+The [getting started guide](https://www.accelerateplugin.com/docs/getting-started/installation/) walks through each step.
 
 == Frequently Asked Questions ==
 
-= Why do I need an Altis subscription (free)? =
+= What does Accelerate do? =
 
-Altis automatically collects and processes analytics data using the Altis Analytics service. A connection to this paid service is required in order to collect and process this data.
+It adds A/B testing, personalization, content promotion and first-party analytics to WordPress, inside the block editor. You test or personalize blocks where you already edit content, and read the results in wp-admin.
+
+= Is Accelerate a good A/B testing plugin for a block-based site? =
+
+That is what it is built for. Any block can become a test, and post titles and featured images can be tested too. If you need to test themes, menus or WooCommerce products, or you build pages with Elementor or Divi, a plugin such as Nelio A/B Testing covers more ground.
+
+= Does it work with page builders? =
+
+Accelerate works with the block editor. It does not test or personalize content built in page builders such as Elementor, Divi or Beaver Builder.
+
+= Does it work with full-page caching? =
+
+Yes. Every visitor receives the same cached page, and the right version of each block is selected in the visitor's browser, so your cache keeps working.
+
+= Why do I need an Accelerate account? =
+
+Accelerate's analytics run on its own analytics service, which collects and processes the data for your site. The account is free up to one million tracked page views a month.
+
+= Where is the analytics data stored? =
+
+In the EU, in AWS Frankfurt (eu-central-1). It is not transferred outside the EU or shared with third parties. Retention depends on your plan: 30 days on Free and 90 days on Premium. Analytics data is processed under the GDPR by Human Made Ltd, a UK registered company. The [data privacy documentation](https://www.accelerateplugin.com/docs/privacy/data-privacy/) lists every field collected.
+
+= Does it respect visitor consent? =
+
+Yes. Accelerate integrates the WP Consent API, so the same consent signal that governs the rest of your site governs Accelerate, and data about visitors is collected according to their consent status.
 
 = Where did Reusable blocks go? =
 
-Altis Accelerate renames Reusable Blocks to Global Blocks, and introduces enhanced tools and workflows to fit the transition to the Global Block mindset. Existing reusable blocks will still exist under Global Blocks name.
+WordPress core renamed Reusable blocks to Synced Patterns in 6.3. Accelerate can test and personalize synced patterns like any other block.
+
+== Changelog ==
