@@ -1,4 +1,3 @@
-/* eslint-disable jsx-a11y/anchor-is-valid */
 import React, { useEffect, useState } from 'react';
 
 /**
@@ -43,15 +42,14 @@ export default function Selector() {
 	const onClick = ( e, id ) => {
 		e.preventDefault();
 
-		if ( selected.indexOf( id ) >= 0 ) {
-			const nextSelected = selected.filter( val => val !== id );
-			setSelected( nextSelected );
-			Altis.Analytics.overrideAudiences( nextSelected );
-		} else {
-			const nextSelected = [ ...selected, id ];
-			setSelected( nextSelected );
-			Altis.Analytics.overrideAudiences( nextSelected );
-		}
+		// Keep the selection in the priority order of the audiences list, so
+		// the preview shows the same variant a visitor in those audiences sees.
+		const toggled = isSelected( id );
+		const nextSelected = audiences
+			.map( audience => audience.id )
+			.filter( audienceId => ( audienceId === id ? ! toggled : isSelected( audienceId ) ) );
+		setSelected( nextSelected );
+		Altis.Analytics.overrideAudiences( nextSelected );
 	};
 	/**
 	 * Prevent link default on click.

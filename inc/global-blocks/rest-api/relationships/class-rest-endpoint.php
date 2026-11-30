@@ -134,7 +134,7 @@ class REST_Endpoint {
 	/**
 	 * Prepares a response for insertion into a collection.
 	 *
-	 * @param WP_REST_Response $response Response object.
+	 * @param mixed $response Response object.
 	 * @return array|mixed Response data, ready for insertion into collection data.
 	 */
 	public function prepare_response_for_collection( $response ) {
@@ -251,8 +251,8 @@ class REST_Endpoint {
 		}
 
 		// Add total and total pages headers.
-		$response->header( 'X-WP-Total', (int) $total_posts );
-		$response->header( 'X-WP-TotalPages', (int) $max_pages );
+		$response->header( 'X-WP-Total', (string) (int) $total_posts );
+		$response->header( 'X-WP-TotalPages', (string) (int) $max_pages );
 
 		$request_params = $request->get_query_params();
 		$base           = add_query_arg( urlencode_deep( $request_params ), rest_url( "{$this->namespace}/{$this->rest_base}" ) );
